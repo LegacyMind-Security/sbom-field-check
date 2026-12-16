@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbom-field-check"
+version = "0.1.0"
+description = "BSI TR-03183-2 field coverage of CycloneDX and SPDX SBOMs, per component, offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "LegacyMind GmbH" }]
+keywords = ["sbom", "cyclonedx", "spdx", "bsi", "tr-03183", "cra"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+  "Private :: Do Not Upload",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.legacymind.de/en/sbom-checker"
+Repository = "https://github.com/LegacyMind-Security/sbom-field-check"
+
+[project.scripts]
+sbom-field-check = "sbom_field_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

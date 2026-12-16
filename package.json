@@ -1,0 +1,65 @@
+{
+  "name": "@legacymind/sbom-field-check",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pretest": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "golden": "node test/make-golden.mjs",
+    "prepublishOnly": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@xmldom/xmldom": "^0.8.10",
+    "zod": "^3.25.0"
+  },
+  "description": "Which BSI TR-03183-2 fields a CycloneDX or SPDX SBOM fills, per component, offline: CLI, library and MCP server. Field coverage, no statement of conformity.",
+  "mcpName": "io.github.LegacyMind-Security/sbom-field-check",
+  "bin": {
+    "sbom-field-check": "bin/sbom-field-check.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/check.ts",
+      "default": "./dist/check.js"
+    }
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "dist/",
+    "src/check.ts",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sbom",
+    "cyclonedx",
+    "spdx",
+    "bsi",
+    "tr-03183",
+    "tr-03183-2",
+    "cra",
+    "mcp",
+    "mcp-server",
+    "firmware",
+    "license",
+    "spdx-license"
+  ],
+  "homepage": "https://www.legacymind.de/en/sbom-checker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LegacyMind-Security/sbom-field-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LegacyMind-Security/sbom-field-check/issues"
+  },
+  "author": "LegacyMind GmbH (https://www.legacymind.de)",
+  "license": "Apache-2.0",
+  "private": true
+}

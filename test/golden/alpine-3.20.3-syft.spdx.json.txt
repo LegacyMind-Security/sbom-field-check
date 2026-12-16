@@ -1,0 +1,48 @@
+alpine-3.20.3-syft.spdx.json
+Format      SPDX 2.3 JSON: not accepted for new SBOMs, the TR wants CycloneDX 1.6 or SPDX 3.0.1 or later (TR 4)
+            The TR maps its fields to SPDX 3; for SPDX 2.x the closest fields are read.
+Components  15
+
+About the SBOM
+  Creator of the SBOM                 5.2.1  missing  (creators names no one with an e-mail)
+  Timestamp                           5.2.1  present  2026-11-07T12:37:14Z
+  SBOM-URI                            5.2.3  present  https://anchore.com/syft/dir/alpine-minirootfs-75dcd1b1-b547-41bc-a93b-a4caa2f26d3e
+
+Per component, required fields (TR 5.2.2)
+  Component creator                   5.2.2  11/15    missing on 4
+  Component name                      5.2.2  15/15    complete
+  Component version                   5.2.2  15/15    complete
+  Filename                            5.2.2  0/15     missing on all
+  Dependencies                        5.2.2  15/15    complete
+  Completeness of dependencies        5.2.2  not expressible in this format
+  Distribution licence (concluded)    5.2.2  0/15     missing on all
+  SHA-512 of the deployable           5.2.2  0/15     missing on all
+  Executable property                 5.2.2  not expressible in this format
+  Archive property                    5.2.2  not expressible in this format
+  Structured property                 5.2.2  not expressible in this format
+
+Per component, additional fields, required where they exist (TR 5.2.3, 5.2.4)
+  Source code URI                     5.2.4  0/15     missing on all
+  URI of the deployable form          5.2.4  14/15    missing on 1
+  Identifier (CPE, purl, SWID)        5.2.4  14/15    missing on 1
+  Original licence (declared)         5.2.4  14/15    missing on 1
+
+Licence identifiers (TR 6.1, SPDX licence list 3.29.0)
+  14/14 components with a licence name it by SPDX identifier or LicenseRef
+
+15 of 15 components have gaps, those with the most first:
+  busybox 1.36.1-r29: Component creator, Filename, Distribution licence (concluded), SHA-512 of the deployable
+  busybox-binsh 1.36.1-r29: Component creator, Filename, Distribution licence (concluded), SHA-512 of the deployable
+  ssl_client 1.36.1-r29: Component creator, Filename, Distribution licence (concluded), SHA-512 of the deployable
+  alpine-minirootfs 3.20.3: Component creator, Filename, Distribution licence (concluded), SHA-512 of the deployable
+  alpine-baselayout 3.6.5-r0: Filename, Distribution licence (concluded), SHA-512 of the deployable
+  alpine-baselayout-data 3.6.5-r0: Filename, Distribution licence (concluded), SHA-512 of the deployable
+  alpine-keys 2.4-r1: Filename, Distribution licence (concluded), SHA-512 of the deployable
+  apk-tools 2.14.4-r0: Filename, Distribution licence (concluded), SHA-512 of the deployable
+  ca-certificates-bundle 20240705-r0: Filename, Distribution licence (concluded), SHA-512 of the deployable
+  libcrypto3 3.3.2-r0: Filename, Distribution licence (concluded), SHA-512 of the deployable
+
+Checked: format (TR 4), data fields (TR 5.2) and the form of licence identifiers (TR 6.1) of BSI TR-03183-2 v2.1.0.
+Not checked: whether an identifier fits the licence (TR 6.1, Annex C), LicenseRef definitions, schema
+validity, dependency depth (TR 5.1). Field coverage, no statement of conformity.
+The same check runs in the browser: https://www.legacymind.de/en/sbom-checker

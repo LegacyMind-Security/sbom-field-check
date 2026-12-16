@@ -1,0 +1,3094 @@
+{
+ "ok": true,
+ "report": {
+  "format": "cyclonedx",
+  "encoding": "json",
+  "version": "1.5",
+  "versionOk": false,
+  "legacyOk": true,
+  "ownMapping": false,
+  "primary": "STM32CubeF4 1.28.3",
+  "sbomFields": [
+   {
+    "id": "sbomCreator",
+    "kind": "required",
+    "ok": false,
+    "elsewhere": true
+   },
+   {
+    "id": "timestamp",
+    "kind": "required",
+    "ok": true,
+    "value": "2025-04-25T08:52:14Z"
+   },
+   {
+    "id": "sbomUri",
+    "kind": "additional",
+    "ok": true,
+    "value": "urn:uuid:973fe6d2-9bb8-476a-a2af-5b738854a3f4"
+   }
+  ],
+  "componentCount": 75,
+  "roles": {
+   "full": 74,
+   "logical": 1,
+   "referenced": 0
+  },
+  "sourceArtifacts": 0,
+  "componentFields": [
+   {
+    "id": "creator",
+    "kind": "required",
+    "present": 0,
+    "total": 75,
+    "missing": [
+     "STM32CubeF4 1.28.3",
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ],
+    "elsewhere": 5
+   },
+   {
+    "id": "name",
+    "kind": "required",
+    "present": 75,
+    "total": 75,
+    "missing": []
+   },
+   {
+    "id": "version",
+    "kind": "required",
+    "present": 75,
+    "total": 75,
+    "missing": []
+   },
+   {
+    "id": "filename",
+    "kind": "required",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "dependencies",
+    "kind": "required",
+    "present": 1,
+    "total": 75,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "completeness",
+    "kind": "required",
+    "present": 0,
+    "total": 75,
+    "missing": [
+     "STM32CubeF4 1.28.3",
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "licenceConcluded",
+    "kind": "required",
+    "present": 0,
+    "total": 75,
+    "missing": [
+     "STM32CubeF4 1.28.3",
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ],
+    "elsewhere": 74
+   },
+   {
+    "id": "hash",
+    "kind": "required",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "executable",
+    "kind": "required",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "archive",
+    "kind": "required",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "structured",
+    "kind": "required",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "sourceUri",
+    "kind": "additional",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "deployableUri",
+    "kind": "additional",
+    "present": 0,
+    "total": 74,
+    "missing": [
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "identifiers",
+    "kind": "additional",
+    "present": 1,
+    "total": 75,
+    "missing": [
+     "STM32CubeF4 1.28.3",
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   },
+   {
+    "id": "licenceDeclared",
+    "kind": "additional",
+    "present": 0,
+    "total": 75,
+    "missing": [
+     "STM32CubeF4 1.28.3",
+     "BSP Common 4.0.1",
+     "BSP dp83848 1.0.2",
+     "BSP lan8742 1.0.4",
+     "BSP lsm303agr 1.0.4",
+     "BSP nt35510 1.0.3",
+     "BSP otm8009a 1.0.7",
+     "BSP STM32412G-Discovery 2.1.0",
+     "BSP STM32469I-Discovery 2.2.1",
+     "BSP STM324x9I-EVAL 3.0.4",
+     "BSP STM32F413H-Discovery 1.1.0",
+     "CMSIS_5 5.9.0",
+     "jQuery 1.7.1",
+     "STemWin_Simulation 1.3.0",
+     "STM32446E_EVAL Applications 1.28.2",
+     "STM32446E_EVAL Examples 1.28.2",
+     "STM32446E_EVAL Templates 1.28.2",
+     "STM32446E-Nucleo Applications 1.28.2",
+     "STM32446E-Nucleo Examples 1.28.2",
+     "STM32446E-Nucleo Templates 1.28.2",
+     "STM32469I-Discovery Applications 1.28.2",
+     "STM32469I-Discovery Examples 1.28.2",
+     "STM32469I-Discovery Templates 1.28.2",
+     "STM32469I_EVAL Applications 1.28.2",
+     "STM32469I_EVAL Examples 1.28.2",
+     "STM32469I_EVAL Templates 1.28.2",
+     "STM324x9I_EVAL Applications 1.28.2",
+     "STM324x9I_EVAL Examples 1.28.2",
+     "STM324x9I_EVAL Templates 1.28.2",
+     "STM324xG_EVAL Applications 1.28.2",
+     "STM324xG_EVAL Examples 1.28.2",
+     "STM324xG_EVAL Templates 1.28.2",
+     "STM32F401-Discovery Applications 1.28.2",
+     "STM32F401-Discovery Examples 1.28.2",
+     "STM32F401-Discovery Templates 1.28.2",
+     "STM32F401RE-Nucleo Applications 1.28.2",
+     "STM32F401RE-Nucleo Examples 1.28.2",
+     "STM32F401RE-Nucleo Templates 1.28.2",
+     "STM32F410xx-Nucleo Applications 1.28.2",
+     "STM32F410xx-Nucleo Examples 1.28.2",
+     "STM32F410xx-Nucleo Templates 1.28.2",
+     "STM32F411E-Discovery Applications 1.28.2",
+     "STM32F411E-Discovery Examples 1.28.2",
+     "STM32F411E-Discovery Templates 1.28.2",
+     "STM32F411RE-Nucleo Applications 1.28.2",
+     "STM32F411RE-Nucleo Examples 1.28.2",
+     "STM32F411RE-Nucleo Templates 1.28.2",
+     "STM32F412G-Discovery Applications 1.28.2",
+     "STM32F412G-Discovery Examples 1.28.2",
+     "STM32F412G-Discovery Templates 1.28.2",
+     "STM32F412ZG-Nucleo Applications 1.28.2",
+     "STM32F412ZG-Nucleo Examples 1.28.2",
+     "STM32F412ZG-Nucleo Templates 1.28.2",
+     "STM32F413H-Discovery Applications 1.28.2",
+     "STM32F413H-Discovery Examples 1.28.2",
+     "STM32F413H-Discovery Templates 1.28.2",
+     "STM32F413ZH-Nucleo Applications 1.28.2",
+     "STM32F413ZH-Nucleo Examples 1.28.2",
+     "STM32F413ZH-Nucleo Templates 1.28.2",
+     "STM32F429I-Discovery Applications 1.28.2",
+     "STM32F429I-Discovery Examples 1.28.2",
+     "STM32F429I-Discovery Templates 1.28.2",
+     "STM32F429ZI-Nucleo Applications 1.28.2",
+     "STM32F429ZI-Nucleo Examples 1.28.2",
+     "STM32F429ZI-Nucleo Templates 1.28.2",
+     "STM32F446ZE-Nucleo Applications 1.28.2",
+     "STM32F446ZE-Nucleo Examples 1.28.2",
+     "STM32F446ZE-Nucleo Templates 1.28.2",
+     "STM32F4-Discovery Applications 1.28.2",
+     "STM32F4-Discovery Examples 1.28.2",
+     "STM32F4-Discovery Templates 1.28.2",
+     "STM32F4xx CMSIS 2.6.11",
+     "STM32F4xx HAL Driver 1.8.5",
+     "STM32_USB_Device_Library 2.11.4",
+     "STM32_USB_Host_Library 3.5.3"
+    ]
+   }
+  ],
+  "components": [
+   {
+    "label": "STM32CubeF4 1.28.3",
+    "role": "logical",
+    "missing": [
+     "creator",
+     "completeness",
+     "licenceConcluded",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP Common 4.0.1",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP dp83848 1.0.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP lan8742 1.0.4",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP lsm303agr 1.0.4",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP nt35510 1.0.3",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP otm8009a 1.0.7",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP STM32412G-Discovery 2.1.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP STM32469I-Discovery 2.2.1",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP STM324x9I-EVAL 3.0.4",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "BSP STM32F413H-Discovery 1.1.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "CMSIS_5 5.9.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "jQuery 1.7.1",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STemWin_Simulation 1.3.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32446E_EVAL Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32446E_EVAL Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32446E_EVAL Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32446E-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32446E-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32446E-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32469I-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32469I-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32469I-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32469I_EVAL Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32469I_EVAL Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32469I_EVAL Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM324x9I_EVAL Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM324x9I_EVAL Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM324x9I_EVAL Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM324xG_EVAL Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM324xG_EVAL Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM324xG_EVAL Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F401-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F401-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F401-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F401RE-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F401RE-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F401RE-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F410xx-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F410xx-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F410xx-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F411E-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F411E-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F411E-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F411RE-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F411RE-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F411RE-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F412G-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F412G-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F412G-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F412ZG-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F412ZG-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F412ZG-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F413H-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F413H-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F413H-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F413ZH-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F413ZH-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F413ZH-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F429I-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F429I-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F429I-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F429ZI-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F429ZI-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F429ZI-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F446ZE-Nucleo Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F446ZE-Nucleo Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F446ZE-Nucleo Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F4-Discovery Applications 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F4-Discovery Examples 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F4-Discovery Templates 1.28.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F4xx CMSIS 2.6.11",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32F4xx HAL Driver 1.8.5",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32_USB_Device_Library 2.11.4",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "STM32_USB_Host_Library 3.5.3",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "completeness",
+     "licenceConcluded",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   }
+  ],
+  "licenceIds": {
+   "listVersion": "3.29.0",
+   "total": 74,
+   "valid": 14,
+   "elsewhere": 60,
+   "deprecated": 0,
+   "invalid": [
+    {
+     "label": "STemWin_Simulation 1.3.0",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32446E_EVAL Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32446E_EVAL Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32446E_EVAL Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32446E-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32446E-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32446E-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32469I-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32469I-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32469I-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32469I_EVAL Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32469I_EVAL Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32469I_EVAL Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM324x9I_EVAL Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM324x9I_EVAL Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM324x9I_EVAL Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM324xG_EVAL Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM324xG_EVAL Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM324xG_EVAL Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F401-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F401-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F401-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F401RE-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F401RE-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F401RE-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F410xx-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F410xx-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F410xx-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F411E-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F411E-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F411E-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F411RE-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F411RE-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F411RE-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F412G-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F412G-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F412G-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F412ZG-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F412ZG-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F412ZG-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F413H-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F413H-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F413H-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F413ZH-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F413ZH-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F413ZH-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F429I-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F429I-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F429I-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F429ZI-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F429ZI-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F429ZI-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F446ZE-Nucleo Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F446ZE-Nucleo Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F446ZE-Nucleo Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F4-Discovery Applications 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F4-Discovery Examples 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32F4-Discovery Templates 1.28.2",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32_USB_Device_Library 2.11.4",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    },
+    {
+     "label": "STM32_USB_Host_Library 3.5.3",
+     "values": [
+      {
+       "value": "Ultimate Liberty license (SLA0044)",
+       "problem": "name"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

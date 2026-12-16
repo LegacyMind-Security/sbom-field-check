@@ -1,0 +1,54 @@
+st-stm32cubef4-1.29.0.cdx.json
+Format      CycloneDX 1.5 JSON: not accepted for new SBOMs, the TR wants CycloneDX 1.6 or SPDX 3.0.1 or later (TR 4)
+Components  141, of which 1 logical (TR 3.2.2)
+Describes   STM32CubeF4 1.29.0
+
+About the SBOM
+  Creator of the SBOM                 5.2.1  missing  (found in metadata.authors or supplier; the TR expects metadata.manufacturer)
+  Timestamp                           5.2.1  present  2026-10-29T14:46:15Z
+  SBOM-URI                            5.2.3  present  urn:uuid:9c5ae9be-952b-4e7a-9cb6-a2da82a0118f
+
+Per component, required fields (TR 5.2.2)
+  Component creator                   5.2.2  0/141    missing on all; 120 carry it in supplier, author or publisher; the TR expects manufacturer with url or contact.email
+  Component name                      5.2.2  141/141  complete
+  Component version                   5.2.2  141/141  complete
+  Filename                            5.2.2  0/140    missing on all
+  Dependencies                        5.2.2  7/141    missing on 134
+  Completeness of dependencies        5.2.2  0/141    missing on all
+  Distribution licence (concluded)    5.2.2  0/141    missing on all; 140 carry it as a licence without acknowledgement concluded
+  SHA-512 of the deployable           5.2.2  0/140    missing on all
+  Executable property                 5.2.2  0/140    missing on all
+  Archive property                    5.2.2  0/140    missing on all
+  Structured property                 5.2.2  0/140    missing on all
+
+Per component, additional fields, required where they exist (TR 5.2.3, 5.2.4)
+  Source code URI                     5.2.4  0/140    missing on all
+  URI of the deployable form          5.2.4  0/140    missing on all
+  Identifier (CPE, purl, SWID)        5.2.4  8/141    missing on 133
+  Original licence (declared)         5.2.4  0/141    missing on all
+
+Licence identifiers (TR 6.1, SPDX licence list 3.29.0)
+  76/140 components with a licence name it by SPDX identifier or LicenseRef
+  64 give at least one licence only by name, text or link. To make it an identifier: the SPDX
+  identifier where one exists, else the ScanCode LicenseDB (LicenseRef-scancode-...), else your own
+  LicenseRef-<your company>-<licence> with the licence text in the SBOM.
+  62x   Ultimate Liberty license (SLA0044)  (name instead of identifier)
+  1x    SOFTWARE PACKAGE LICENSE AGREEMENT (SLA0048)  (name instead of identifier)
+  1x    SLA0047  (name instead of identifier)
+
+141 of 141 components have gaps, those with the most first:
+  ARM-software/CMSIS-FreeRTOS 10.3.1: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  Audio PDM 3.5.2: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP Adafruit Shield (reference ID 802) 3.0.6: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP ampire480272 1.0.4: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP ampire640480 1.0.4: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP Common 4.0.1: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP cs43l22 2.0.5: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP dp83848 1.0.2: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP exc7200 1.0.3: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  BSP ft3x67 1.0.2: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+
+Checked: format (TR 4), data fields (TR 5.2) and the form of licence identifiers (TR 6.1) of BSI TR-03183-2 v2.1.0.
+Not checked: whether an identifier fits the licence (TR 6.1, Annex C), LicenseRef definitions, schema
+validity, dependency depth (TR 5.1). Field coverage, no statement of conformity.
+The same check runs in the browser: https://www.legacymind.de/en/sbom-checker

@@ -1,0 +1,66 @@
+dropwizard-1.3.15.cdx.json
+Format      CycloneDX 1.2 JSON: not accepted for new SBOMs, the TR wants CycloneDX 1.6 or SPDX 3.0.1 or later (TR 4)
+Components  168
+Describes   dropwizard-parent 1.3.15
+
+About the SBOM
+  Creator of the SBOM                 5.2.1  missing
+  Timestamp                           5.2.1  present  2020-08-02T21:27:04Z
+  SBOM-URI                            5.2.3  present  urn:uuid:b4f2954f-a96d-4578-9509-1ae2d6476209
+
+Per component, required fields (TR 5.2.2)
+  Component creator                   5.2.2  0/168    missing on all; 90 carry it in supplier, author or publisher; the TR expects manufacturer with url or contact.email
+  Component name                      5.2.2  168/168  complete
+  Component version                   5.2.2  168/168  complete
+  Filename                            5.2.2  0/168    missing on all
+  Dependencies                        5.2.2  167/168  missing on 1
+  Completeness of dependencies        5.2.2  0/168    missing on all
+  Distribution licence (concluded)    5.2.2  0/168    missing on all; 134 carry it as a licence without acknowledgement concluded
+  SHA-512 of the deployable           5.2.2  0/168    missing on all; 167 carry it on the component (hashes); the TR expects it on the distribution reference
+  Executable property                 5.2.2  0/168    missing on all
+  Archive property                    5.2.2  0/168    missing on all
+  Structured property                 5.2.2  0/168    missing on all
+
+Per component, additional fields, required where they exist (TR 5.2.3, 5.2.4)
+  Source code URI                     5.2.4  0/168    missing on all; 131 carry it as a vcs reference; the TR expects source-distribution
+  URI of the deployable form          5.2.4  115/168  missing on 53
+  Identifier (CPE, purl, SWID)        5.2.4  168/168  complete
+  Original licence (declared)         5.2.4  0/168    missing on all
+
+Licence identifiers (TR 6.1, SPDX licence list 3.29.0)
+  114/134 components with a licence name it by SPDX identifier or LicenseRef
+  20 give at least one licence only by name, text or link. To make it an identifier: the SPDX
+  identifier where one exists, else the ScanCode LicenseDB (LicenseRef-scancode-...), else your own
+  LicenseRef-<your company>-<licence> with the licence text in the SBOM.
+  3 use an identifier SPDX lists as deprecated.
+  4x    Eclipse Public License v2.0  (name instead of identifier)
+        SPDX list for the licence link: EPL-2.0
+  3x    GNU Lesser General Public License  (name instead of identifier)
+        SPDX list for the licence link: LGPL-2.1-only or LGPL-2.1-or-later
+  2x    GNU Lesser General Public License  (name instead of identifier)
+  2x    GNU General Public License (GPL), version 2, with the Classpath exception  (name instead of identifier)
+  1x    GNU General Public License, version 2 (GPL2), with the classpath exception  (name instead of identifier)
+  1x    Apache Software Licenses  (name instead of identifier)
+        SPDX list for the licence link: Apache-2.0
+  1x    Eclipse Distribution License (EDL), Version 1.0  (name instead of identifier)
+        SPDX list for the licence link: BSD-3-Clause
+  1x    BSD License  (name instead of identifier)
+  1x    Common Development and Distribution License  (name instead of identifier)
+  1x    GNU General Public License, Version 2 with the Classpath Exception  (name instead of identifier)
+
+168 of 168 components have gaps, those with the most first:
+  dropwizard-parent 1.3.15: Component creator, Filename, Dependencies, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  jackson-annotations 2.9.10: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  guava 24.1.1-jre: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  checker-compat-qual 2.0.0: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  error_prone_annotations 2.1.3: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  j2objc-annotations 1.1: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  animal-sniffer-annotations 1.14: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  jsr305 3.0.2: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  joda-time 2.10.1: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+  dropwizard-util 1.3.15: Component creator, Filename, Completeness of dependencies, Distribution licence (concluded), SHA-512 of the deployable, Executable property, Archive property, Structured property
+
+Checked: format (TR 4), data fields (TR 5.2) and the form of licence identifiers (TR 6.1) of BSI TR-03183-2 v2.1.0.
+Not checked: whether an identifier fits the licence (TR 6.1, Annex C), LicenseRef definitions, schema
+validity, dependency depth (TR 5.1). Field coverage, no statement of conformity.
+The same check runs in the browser: https://www.legacymind.de/en/sbom-checker

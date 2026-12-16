@@ -1,0 +1,4649 @@
+{
+ "ok": true,
+ "report": {
+  "format": "spdx2",
+  "encoding": "json",
+  "version": "2.3",
+  "versionOk": false,
+  "legacyOk": false,
+  "ownMapping": true,
+  "sbomFields": [
+   {
+    "id": "sbomCreator",
+    "kind": "required",
+    "ok": false,
+    "elsewhere": true
+   },
+   {
+    "id": "timestamp",
+    "kind": "required",
+    "ok": true,
+    "value": "2026-11-24T01:22:19Z"
+   },
+   {
+    "id": "sbomUri",
+    "kind": "additional",
+    "ok": true,
+    "value": "https://spdx.org/spdxdocs/px4_fmu-v6x_default-fbb21a6b-d239-5f76-8bae-bea218697a8a"
+   }
+  ],
+  "componentCount": 273,
+  "roles": {
+   "full": 273,
+   "logical": 0,
+   "referenced": 0
+  },
+  "sourceArtifacts": 0,
+  "componentFields": [
+   {
+    "id": "creator",
+    "kind": "required",
+    "present": 0,
+    "total": 273,
+    "missing": [
+     "px4_fmu-v6x_default v1.18.0-dirty",
+     "mavlink f9cb1f9e482977446c3dd953a16368d4834c6aa5",
+     "PX4-GPSDrivers 3d2f8d87fa152182adc1e1c0dd07dc633678e269",
+     "NuttX 3cc0c49601597d4a0c4df43b134b0dbc633dd04c",
+     "NuttX-apps e37940d8535f603a16b8f6f21c21edaf584218aa",
+     "libevents 9ef591c447fe0386d698bf6fb9a6d27e43988ee4",
+     "Micro-XRCE-DDS-Client 711aef423edd1820347b866d1e4164832df35d04",
+     "heatshrink 052e6de72f67f1777198bce98f3de62f7f3c16a0",
+     "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+     "DSDL 993be80a62ec957c01fb41115b83663959a49f46",
+     "pydronecan 19fdf2e5b383243ccdb1094edae0603cf11469e8",
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "lib/adsb v1.18.0-dirty",
+     "lib/airspeed v1.18.0-dirty",
+     "lib/atmosphere v1.18.0-dirty",
+     "lib/battery v1.18.0-dirty",
+     "lib/button v1.18.0-dirty",
+     "lib/cdev v1.18.0-dirty",
+     "lib/circuit_breaker v1.18.0-dirty",
+     "lib/clock_offset_estimator v1.18.0-dirty",
+     "lib/collision_prevention v1.18.0-dirty",
+     "lib/control_allocation/control_allocation v1.18.0-dirty",
+     "lib/control_allocation/actuator_effectiveness v1.18.0-dirty",
+     "lib/controllib v1.18.0-dirty",
+     "lib/conversion v1.18.0-dirty",
+     "lib/dataman_client v1.18.0-dirty",
+     "lib/drivers/accelerometer v1.18.0-dirty",
+     "lib/drivers/barometer v1.18.0-dirty",
+     "lib/drivers/device v1.18.0-dirty",
+     "lib/drivers/gyroscope v1.18.0-dirty",
+     "lib/drivers/led v1.18.0-dirty",
+     "lib/drivers/magnetometer v1.18.0-dirty",
+     "lib/drivers/rangefinder v1.18.0-dirty",
+     "lib/drivers/smbus v1.18.0-dirty",
+     "lib/drivers/smbus_sbs v1.18.0-dirty",
+     "lib/drivers/mcp_common v1.18.0-dirty",
+     "lib/failure_injection v1.18.0-dirty",
+     "lib/gnss v1.18.0-dirty",
+     "lib/heatshrink v1.18.0-dirty",
+     "lib/hysteresis v1.18.0-dirty",
+     "lib/led v1.18.0-dirty",
+     "lib/mathlib v1.18.0-dirty",
+     "lib/mixer_module v1.18.0-dirty",
+     "lib/motion_planning v1.18.0-dirty",
+     "lib/npfg v1.18.0-dirty",
+     "lib/fw_performance_model v1.18.0-dirty",
+     "lib/pid v1.18.0-dirty",
+     "lib/pure_pursuit v1.18.0-dirty",
+     "lib/rate_control v1.18.0-dirty",
+     "lib/ringbuffer v1.18.0-dirty",
+     "lib/rover_control v1.18.0-dirty",
+     "lib/rtl v1.18.0-dirty",
+     "lib/sensor_calibration v1.18.0-dirty",
+     "lib/slew_rate v1.18.0-dirty",
+     "lib/sticks v1.18.0-dirty",
+     "lib/stick_yaw v1.18.0-dirty",
+     "lib/systemlib v1.18.0-dirty",
+     "lib/system_identification v1.18.0-dirty",
+     "lib/tecs v1.18.0-dirty",
+     "lib/terrain_estimation v1.18.0-dirty",
+     "lib/timesync v1.18.0-dirty",
+     "lib/tunes v1.18.0-dirty",
+     "lib/variable_length_ringbuffer v1.18.0-dirty",
+     "lib/weather_vane v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/gpio/mcp v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/srgbled v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/adc v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_critmon v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_reset v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/dshot v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/hrt v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/led_pwm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/io_pins v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/spi v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/version v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial v1.18.0-dirty",
+     "platforms/common/uORB v1.18.0-dirty",
+     "platforms/common/px4_work_queue v1.18.0-dirty",
+     "drivers/adc/ads1115 v1.18.0-dirty",
+     "drivers/adc/board_adc v1.18.0-dirty",
+     "drivers/barometer/bmp388 v1.18.0-dirty",
+     "drivers/barometer/bmp581 v1.18.0-dirty",
+     "drivers/barometer/invensense/icp201xx v1.18.0-dirty",
+     "drivers/camera_capture v1.18.0-dirty",
+     "drivers/camera_trigger v1.18.0-dirty",
+     "drivers/cdcacm_autostart v1.18.0-dirty",
+     "drivers/differential_pressure/ms4525do v1.18.0-dirty",
+     "drivers/differential_pressure/ms5525dso v1.18.0-dirty",
+     "drivers/differential_pressure/sdp3x v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_i2c v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_serial v1.18.0-dirty",
+     "drivers/distance_sensor/ll40ls v1.18.0-dirty",
+     "drivers/distance_sensor/tf02pro v1.18.0-dirty",
+     "drivers/distance_sensor/tfmini v1.18.0-dirty",
+     "drivers/distance_sensor/ulanding_radar v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l0x v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l1x v1.18.0-dirty",
+     "drivers/dshot v1.18.0-dirty",
+     "drivers/gnss/septentrio v1.18.0-dirty",
+     "drivers/gps v1.18.0-dirty",
+     "drivers/heater v1.18.0-dirty",
+     "drivers/imu/analog_devices/adis16470 v1.18.0-dirty",
+     "drivers/imu/bosch/bmi088 v1.18.0-dirty",
+     "drivers/imu/invensense/icm20649 v1.18.0-dirty",
+     "drivers/imu/invensense/icm42670p v1.18.0-dirty",
+     "drivers/imu/invensense/icm42688p v1.18.0-dirty",
+     "drivers/imu/invensense/icm45686 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42652 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42653 v1.18.0-dirty",
+     "drivers/imu/st/lsm6dsv v1.18.0-dirty",
+     "drivers/lights/rgbled v1.18.0-dirty",
+     "drivers/lights/rgbled_aw2023 v1.18.0-dirty",
+     "drivers/lights/rgbled_is31fl3195 v1.18.0-dirty",
+     "drivers/lights/rgbled_lp5562 v1.18.0-dirty",
+     "drivers/lights/rgbled_ncp5623c v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak09916 v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak8963 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm150 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm350 v1.18.0-dirty",
+     "drivers/magnetometer/hmc5883 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8308 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8310 v1.18.0-dirty",
+     "drivers/magnetometer/lis3mdl v1.18.0-dirty",
+     "drivers/magnetometer/lsm303agr v1.18.0-dirty",
+     "drivers/magnetometer/memsic/mmc5983ma v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883l v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883p v1.18.0-dirty",
+     "drivers/magnetometer/rm3100 v1.18.0-dirty",
+     "drivers/magnetometer/st/iis2mdc v1.18.0-dirty",
+     "drivers/magnetometer/voltafield/af9838 v1.18.0-dirty",
+     "drivers/osd/msp_osd/MessageDisplay v1.18.0-dirty",
+     "drivers/osd/msp_osd v1.18.0-dirty",
+     "drivers/power_monitor/ina226 v1.18.0-dirty",
+     "drivers/power_monitor/ina228 v1.18.0-dirty",
+     "drivers/power_monitor/ina238 v1.18.0-dirty",
+     "drivers/pwm_input v1.18.0-dirty",
+     "drivers/pwm_out v1.18.0-dirty",
+     "drivers/px4io v1.18.0-dirty",
+     "drivers/rc/crsf_rc v1.18.0-dirty",
+     "drivers/rc/dsm_rc v1.18.0-dirty",
+     "drivers/rc/ghst_rc v1.18.0-dirty",
+     "drivers/rc/sbus_rc v1.18.0-dirty",
+     "drivers/safety_button v1.18.0-dirty",
+     "drivers/tone_alarm v1.18.0-dirty",
+     "drivers/uavcan v1.18.0-dirty",
+     "modules/airspeed_selector v1.18.0-dirty",
+     "modules/battery_status v1.18.0-dirty",
+     "modules/camera_feedback v1.18.0-dirty",
+     "modules/commander/Arming/ArmAuthorization v1.18.0-dirty",
+     "modules/commander/failsafe v1.18.0-dirty",
+     "modules/commander/failure_detector v1.18.0-dirty",
+     "modules/commander/HealthAndArmingChecks v1.18.0-dirty",
+     "modules/commander/MulticopterThrowLaunch v1.18.0-dirty",
+     "modules/commander v1.18.0-dirty",
+     "modules/control_allocator/VehicleActuatorEffectiveness v1.18.0-dirty",
+     "modules/control_allocator v1.18.0-dirty",
+     "modules/dataman v1.18.0-dirty",
+     "modules/ekf2 v1.18.0-dirty",
+     "modules/esc_battery v1.18.0-dirty",
+     "modules/events v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/FlightTask v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Utility v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Auto v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Descend v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Failsafe v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAcceleration v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAccelerationSlow v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitude v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualPosition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Transition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AltitudeCruise v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Orbit v1.18.0-dirty",
+     "modules/flight_mode_manager v1.18.0-dirty",
+     "modules/fw_att_control v1.18.0-dirty",
+     "modules/fw_autotune_attitude_control v1.18.0-dirty",
+     "modules/fw_lateral_longitudinal_control v1.18.0-dirty",
+     "modules/fw_mode_manager/launchdetection v1.18.0-dirty",
+     "modules/fw_mode_manager/runway_takeoff v1.18.0-dirty",
+     "modules/fw_mode_manager v1.18.0-dirty",
+     "modules/fw_rate_control v1.18.0-dirty",
+     "modules/gimbal v1.18.0-dirty",
+     "modules/gyro_calibration v1.18.0-dirty",
+     "modules/hardfault_stream v1.18.0-dirty",
+     "modules/land_detector v1.18.0-dirty",
+     "modules/landing_target_estimator v1.18.0-dirty",
+     "modules/load_mon v1.18.0-dirty",
+     "modules/logger v1.18.0-dirty",
+     "modules/mag_bias_estimator v1.18.0-dirty",
+     "modules/manual_control v1.18.0-dirty",
+     "modules/mavlink v1.18.0-dirty",
+     "modules/mc_att_control/AttitudeControl v1.18.0-dirty",
+     "modules/mc_att_control v1.18.0-dirty",
+     "modules/mc_autotune_attitude_control v1.18.0-dirty",
+     "modules/mc_hover_thrust_estimator v1.18.0-dirty",
+     "modules/mc_pos_control/GotoControl v1.18.0-dirty",
+     "modules/mc_pos_control/PositionControl v1.18.0-dirty",
+     "modules/mc_pos_control/Takeoff v1.18.0-dirty",
+     "modules/mc_pos_control v1.18.0-dirty",
+     "modules/mc_rate_control v1.18.0-dirty",
+     "modules/navigator/MissionFeasibility v1.18.0-dirty",
+     "modules/navigator v1.18.0-dirty",
+     "modules/rc_update v1.18.0-dirty",
+     "modules/sensors/data_validator v1.18.0-dirty",
+     "modules/sensors/vehicle_acceleration v1.18.0-dirty",
+     "modules/sensors/vehicle_imu v1.18.0-dirty",
+     "modules/sensors/vehicle_air_data v1.18.0-dirty",
+     "modules/sensors/vehicle_angular_velocity v1.18.0-dirty",
+     "modules/sensors/vehicle_gps_position v1.18.0-dirty",
+     "modules/sensors/vehicle_magnetometer v1.18.0-dirty",
+     "modules/sensors/vehicle_optical_flow v1.18.0-dirty",
+     "modules/sensors v1.18.0-dirty",
+     "modules/uxrce_dds_client v1.18.0-dirty",
+     "modules/vtol_att_control v1.18.0-dirty",
+     "systemcmds/actuator_test v1.18.0-dirty",
+     "systemcmds/bsondump v1.18.0-dirty",
+     "systemcmds/dmesg v1.18.0-dirty",
+     "systemcmds/gpio v1.18.0-dirty",
+     "systemcmds/hardfault_log v1.18.0-dirty",
+     "systemcmds/i2c_launcher v1.18.0-dirty",
+     "systemcmds/i2cdetect v1.18.0-dirty",
+     "systemcmds/led_control v1.18.0-dirty",
+     "systemcmds/mft v1.18.0-dirty",
+     "systemcmds/mtd v1.18.0-dirty",
+     "systemcmds/netman v1.18.0-dirty",
+     "systemcmds/nshterm v1.18.0-dirty",
+     "systemcmds/param v1.18.0-dirty",
+     "systemcmds/perf v1.18.0-dirty",
+     "systemcmds/reboot v1.18.0-dirty",
+     "systemcmds/system_time v1.18.0-dirty",
+     "systemcmds/top v1.18.0-dirty",
+     "systemcmds/topic_listener v1.18.0-dirty",
+     "systemcmds/tune_control v1.18.0-dirty",
+     "systemcmds/uorb v1.18.0-dirty",
+     "systemcmds/ver v1.18.0-dirty",
+     "systemcmds/work_queue v1.18.0-dirty",
+     "lib/events v1.18.0-dirty",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ],
+    "elsewhere": 241
+   },
+   {
+    "id": "name",
+    "kind": "required",
+    "present": 273,
+    "total": 273,
+    "missing": []
+   },
+   {
+    "id": "version",
+    "kind": "required",
+    "present": 273,
+    "total": 273,
+    "missing": []
+   },
+   {
+    "id": "filename",
+    "kind": "required",
+    "present": 1,
+    "total": 273,
+    "missing": [
+     "mavlink f9cb1f9e482977446c3dd953a16368d4834c6aa5",
+     "PX4-GPSDrivers 3d2f8d87fa152182adc1e1c0dd07dc633678e269",
+     "NuttX 3cc0c49601597d4a0c4df43b134b0dbc633dd04c",
+     "NuttX-apps e37940d8535f603a16b8f6f21c21edaf584218aa",
+     "libevents 9ef591c447fe0386d698bf6fb9a6d27e43988ee4",
+     "Micro-XRCE-DDS-Client 711aef423edd1820347b866d1e4164832df35d04",
+     "heatshrink 052e6de72f67f1777198bce98f3de62f7f3c16a0",
+     "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+     "DSDL 993be80a62ec957c01fb41115b83663959a49f46",
+     "pydronecan 19fdf2e5b383243ccdb1094edae0603cf11469e8",
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "lib/adsb v1.18.0-dirty",
+     "lib/airspeed v1.18.0-dirty",
+     "lib/atmosphere v1.18.0-dirty",
+     "lib/battery v1.18.0-dirty",
+     "lib/button v1.18.0-dirty",
+     "lib/cdev v1.18.0-dirty",
+     "lib/circuit_breaker v1.18.0-dirty",
+     "lib/clock_offset_estimator v1.18.0-dirty",
+     "lib/collision_prevention v1.18.0-dirty",
+     "lib/control_allocation/control_allocation v1.18.0-dirty",
+     "lib/control_allocation/actuator_effectiveness v1.18.0-dirty",
+     "lib/controllib v1.18.0-dirty",
+     "lib/conversion v1.18.0-dirty",
+     "lib/dataman_client v1.18.0-dirty",
+     "lib/drivers/accelerometer v1.18.0-dirty",
+     "lib/drivers/barometer v1.18.0-dirty",
+     "lib/drivers/device v1.18.0-dirty",
+     "lib/drivers/gyroscope v1.18.0-dirty",
+     "lib/drivers/led v1.18.0-dirty",
+     "lib/drivers/magnetometer v1.18.0-dirty",
+     "lib/drivers/rangefinder v1.18.0-dirty",
+     "lib/drivers/smbus v1.18.0-dirty",
+     "lib/drivers/smbus_sbs v1.18.0-dirty",
+     "lib/drivers/mcp_common v1.18.0-dirty",
+     "lib/failure_injection v1.18.0-dirty",
+     "lib/gnss v1.18.0-dirty",
+     "lib/heatshrink v1.18.0-dirty",
+     "lib/hysteresis v1.18.0-dirty",
+     "lib/led v1.18.0-dirty",
+     "lib/mathlib v1.18.0-dirty",
+     "lib/mixer_module v1.18.0-dirty",
+     "lib/motion_planning v1.18.0-dirty",
+     "lib/npfg v1.18.0-dirty",
+     "lib/fw_performance_model v1.18.0-dirty",
+     "lib/pid v1.18.0-dirty",
+     "lib/pure_pursuit v1.18.0-dirty",
+     "lib/rate_control v1.18.0-dirty",
+     "lib/ringbuffer v1.18.0-dirty",
+     "lib/rover_control v1.18.0-dirty",
+     "lib/rtl v1.18.0-dirty",
+     "lib/sensor_calibration v1.18.0-dirty",
+     "lib/slew_rate v1.18.0-dirty",
+     "lib/sticks v1.18.0-dirty",
+     "lib/stick_yaw v1.18.0-dirty",
+     "lib/systemlib v1.18.0-dirty",
+     "lib/system_identification v1.18.0-dirty",
+     "lib/tecs v1.18.0-dirty",
+     "lib/terrain_estimation v1.18.0-dirty",
+     "lib/timesync v1.18.0-dirty",
+     "lib/tunes v1.18.0-dirty",
+     "lib/variable_length_ringbuffer v1.18.0-dirty",
+     "lib/weather_vane v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/gpio/mcp v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/srgbled v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/adc v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_critmon v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_reset v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/dshot v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/hrt v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/led_pwm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/io_pins v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/spi v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/version v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial v1.18.0-dirty",
+     "platforms/common/uORB v1.18.0-dirty",
+     "platforms/common/px4_work_queue v1.18.0-dirty",
+     "drivers/adc/ads1115 v1.18.0-dirty",
+     "drivers/adc/board_adc v1.18.0-dirty",
+     "drivers/barometer/bmp388 v1.18.0-dirty",
+     "drivers/barometer/bmp581 v1.18.0-dirty",
+     "drivers/barometer/invensense/icp201xx v1.18.0-dirty",
+     "drivers/camera_capture v1.18.0-dirty",
+     "drivers/camera_trigger v1.18.0-dirty",
+     "drivers/cdcacm_autostart v1.18.0-dirty",
+     "drivers/differential_pressure/ms4525do v1.18.0-dirty",
+     "drivers/differential_pressure/ms5525dso v1.18.0-dirty",
+     "drivers/differential_pressure/sdp3x v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_i2c v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_serial v1.18.0-dirty",
+     "drivers/distance_sensor/ll40ls v1.18.0-dirty",
+     "drivers/distance_sensor/tf02pro v1.18.0-dirty",
+     "drivers/distance_sensor/tfmini v1.18.0-dirty",
+     "drivers/distance_sensor/ulanding_radar v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l0x v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l1x v1.18.0-dirty",
+     "drivers/dshot v1.18.0-dirty",
+     "drivers/gnss/septentrio v1.18.0-dirty",
+     "drivers/gps v1.18.0-dirty",
+     "drivers/heater v1.18.0-dirty",
+     "drivers/imu/analog_devices/adis16470 v1.18.0-dirty",
+     "drivers/imu/bosch/bmi088 v1.18.0-dirty",
+     "drivers/imu/invensense/icm20649 v1.18.0-dirty",
+     "drivers/imu/invensense/icm42670p v1.18.0-dirty",
+     "drivers/imu/invensense/icm42688p v1.18.0-dirty",
+     "drivers/imu/invensense/icm45686 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42652 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42653 v1.18.0-dirty",
+     "drivers/imu/st/lsm6dsv v1.18.0-dirty",
+     "drivers/lights/rgbled v1.18.0-dirty",
+     "drivers/lights/rgbled_aw2023 v1.18.0-dirty",
+     "drivers/lights/rgbled_is31fl3195 v1.18.0-dirty",
+     "drivers/lights/rgbled_lp5562 v1.18.0-dirty",
+     "drivers/lights/rgbled_ncp5623c v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak09916 v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak8963 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm150 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm350 v1.18.0-dirty",
+     "drivers/magnetometer/hmc5883 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8308 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8310 v1.18.0-dirty",
+     "drivers/magnetometer/lis3mdl v1.18.0-dirty",
+     "drivers/magnetometer/lsm303agr v1.18.0-dirty",
+     "drivers/magnetometer/memsic/mmc5983ma v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883l v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883p v1.18.0-dirty",
+     "drivers/magnetometer/rm3100 v1.18.0-dirty",
+     "drivers/magnetometer/st/iis2mdc v1.18.0-dirty",
+     "drivers/magnetometer/voltafield/af9838 v1.18.0-dirty",
+     "drivers/osd/msp_osd/MessageDisplay v1.18.0-dirty",
+     "drivers/osd/msp_osd v1.18.0-dirty",
+     "drivers/power_monitor/ina226 v1.18.0-dirty",
+     "drivers/power_monitor/ina228 v1.18.0-dirty",
+     "drivers/power_monitor/ina238 v1.18.0-dirty",
+     "drivers/pwm_input v1.18.0-dirty",
+     "drivers/pwm_out v1.18.0-dirty",
+     "drivers/px4io v1.18.0-dirty",
+     "drivers/rc/crsf_rc v1.18.0-dirty",
+     "drivers/rc/dsm_rc v1.18.0-dirty",
+     "drivers/rc/ghst_rc v1.18.0-dirty",
+     "drivers/rc/sbus_rc v1.18.0-dirty",
+     "drivers/safety_button v1.18.0-dirty",
+     "drivers/tone_alarm v1.18.0-dirty",
+     "drivers/uavcan v1.18.0-dirty",
+     "modules/airspeed_selector v1.18.0-dirty",
+     "modules/battery_status v1.18.0-dirty",
+     "modules/camera_feedback v1.18.0-dirty",
+     "modules/commander/Arming/ArmAuthorization v1.18.0-dirty",
+     "modules/commander/failsafe v1.18.0-dirty",
+     "modules/commander/failure_detector v1.18.0-dirty",
+     "modules/commander/HealthAndArmingChecks v1.18.0-dirty",
+     "modules/commander/MulticopterThrowLaunch v1.18.0-dirty",
+     "modules/commander v1.18.0-dirty",
+     "modules/control_allocator/VehicleActuatorEffectiveness v1.18.0-dirty",
+     "modules/control_allocator v1.18.0-dirty",
+     "modules/dataman v1.18.0-dirty",
+     "modules/ekf2 v1.18.0-dirty",
+     "modules/esc_battery v1.18.0-dirty",
+     "modules/events v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/FlightTask v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Utility v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Auto v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Descend v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Failsafe v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAcceleration v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAccelerationSlow v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitude v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualPosition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Transition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AltitudeCruise v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Orbit v1.18.0-dirty",
+     "modules/flight_mode_manager v1.18.0-dirty",
+     "modules/fw_att_control v1.18.0-dirty",
+     "modules/fw_autotune_attitude_control v1.18.0-dirty",
+     "modules/fw_lateral_longitudinal_control v1.18.0-dirty",
+     "modules/fw_mode_manager/launchdetection v1.18.0-dirty",
+     "modules/fw_mode_manager/runway_takeoff v1.18.0-dirty",
+     "modules/fw_mode_manager v1.18.0-dirty",
+     "modules/fw_rate_control v1.18.0-dirty",
+     "modules/gimbal v1.18.0-dirty",
+     "modules/gyro_calibration v1.18.0-dirty",
+     "modules/hardfault_stream v1.18.0-dirty",
+     "modules/land_detector v1.18.0-dirty",
+     "modules/landing_target_estimator v1.18.0-dirty",
+     "modules/load_mon v1.18.0-dirty",
+     "modules/logger v1.18.0-dirty",
+     "modules/mag_bias_estimator v1.18.0-dirty",
+     "modules/manual_control v1.18.0-dirty",
+     "modules/mavlink v1.18.0-dirty",
+     "modules/mc_att_control/AttitudeControl v1.18.0-dirty",
+     "modules/mc_att_control v1.18.0-dirty",
+     "modules/mc_autotune_attitude_control v1.18.0-dirty",
+     "modules/mc_hover_thrust_estimator v1.18.0-dirty",
+     "modules/mc_pos_control/GotoControl v1.18.0-dirty",
+     "modules/mc_pos_control/PositionControl v1.18.0-dirty",
+     "modules/mc_pos_control/Takeoff v1.18.0-dirty",
+     "modules/mc_pos_control v1.18.0-dirty",
+     "modules/mc_rate_control v1.18.0-dirty",
+     "modules/navigator/MissionFeasibility v1.18.0-dirty",
+     "modules/navigator v1.18.0-dirty",
+     "modules/rc_update v1.18.0-dirty",
+     "modules/sensors/data_validator v1.18.0-dirty",
+     "modules/sensors/vehicle_acceleration v1.18.0-dirty",
+     "modules/sensors/vehicle_imu v1.18.0-dirty",
+     "modules/sensors/vehicle_air_data v1.18.0-dirty",
+     "modules/sensors/vehicle_angular_velocity v1.18.0-dirty",
+     "modules/sensors/vehicle_gps_position v1.18.0-dirty",
+     "modules/sensors/vehicle_magnetometer v1.18.0-dirty",
+     "modules/sensors/vehicle_optical_flow v1.18.0-dirty",
+     "modules/sensors v1.18.0-dirty",
+     "modules/uxrce_dds_client v1.18.0-dirty",
+     "modules/vtol_att_control v1.18.0-dirty",
+     "systemcmds/actuator_test v1.18.0-dirty",
+     "systemcmds/bsondump v1.18.0-dirty",
+     "systemcmds/dmesg v1.18.0-dirty",
+     "systemcmds/gpio v1.18.0-dirty",
+     "systemcmds/hardfault_log v1.18.0-dirty",
+     "systemcmds/i2c_launcher v1.18.0-dirty",
+     "systemcmds/i2cdetect v1.18.0-dirty",
+     "systemcmds/led_control v1.18.0-dirty",
+     "systemcmds/mft v1.18.0-dirty",
+     "systemcmds/mtd v1.18.0-dirty",
+     "systemcmds/netman v1.18.0-dirty",
+     "systemcmds/nshterm v1.18.0-dirty",
+     "systemcmds/param v1.18.0-dirty",
+     "systemcmds/perf v1.18.0-dirty",
+     "systemcmds/reboot v1.18.0-dirty",
+     "systemcmds/system_time v1.18.0-dirty",
+     "systemcmds/top v1.18.0-dirty",
+     "systemcmds/topic_listener v1.18.0-dirty",
+     "systemcmds/tune_control v1.18.0-dirty",
+     "systemcmds/uorb v1.18.0-dirty",
+     "systemcmds/ver v1.18.0-dirty",
+     "systemcmds/work_queue v1.18.0-dirty",
+     "lib/events v1.18.0-dirty",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "dependencies",
+    "kind": "required",
+    "present": 241,
+    "total": 273,
+    "missing": [
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "completeness",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "licenceConcluded",
+    "kind": "required",
+    "present": 240,
+    "total": 273,
+    "missing": [
+     "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "hash",
+    "kind": "required",
+    "present": 0,
+    "total": 273,
+    "missing": [
+     "px4_fmu-v6x_default v1.18.0-dirty",
+     "mavlink f9cb1f9e482977446c3dd953a16368d4834c6aa5",
+     "PX4-GPSDrivers 3d2f8d87fa152182adc1e1c0dd07dc633678e269",
+     "NuttX 3cc0c49601597d4a0c4df43b134b0dbc633dd04c",
+     "NuttX-apps e37940d8535f603a16b8f6f21c21edaf584218aa",
+     "libevents 9ef591c447fe0386d698bf6fb9a6d27e43988ee4",
+     "Micro-XRCE-DDS-Client 711aef423edd1820347b866d1e4164832df35d04",
+     "heatshrink 052e6de72f67f1777198bce98f3de62f7f3c16a0",
+     "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+     "DSDL 993be80a62ec957c01fb41115b83663959a49f46",
+     "pydronecan 19fdf2e5b383243ccdb1094edae0603cf11469e8",
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "lib/adsb v1.18.0-dirty",
+     "lib/airspeed v1.18.0-dirty",
+     "lib/atmosphere v1.18.0-dirty",
+     "lib/battery v1.18.0-dirty",
+     "lib/button v1.18.0-dirty",
+     "lib/cdev v1.18.0-dirty",
+     "lib/circuit_breaker v1.18.0-dirty",
+     "lib/clock_offset_estimator v1.18.0-dirty",
+     "lib/collision_prevention v1.18.0-dirty",
+     "lib/control_allocation/control_allocation v1.18.0-dirty",
+     "lib/control_allocation/actuator_effectiveness v1.18.0-dirty",
+     "lib/controllib v1.18.0-dirty",
+     "lib/conversion v1.18.0-dirty",
+     "lib/dataman_client v1.18.0-dirty",
+     "lib/drivers/accelerometer v1.18.0-dirty",
+     "lib/drivers/barometer v1.18.0-dirty",
+     "lib/drivers/device v1.18.0-dirty",
+     "lib/drivers/gyroscope v1.18.0-dirty",
+     "lib/drivers/led v1.18.0-dirty",
+     "lib/drivers/magnetometer v1.18.0-dirty",
+     "lib/drivers/rangefinder v1.18.0-dirty",
+     "lib/drivers/smbus v1.18.0-dirty",
+     "lib/drivers/smbus_sbs v1.18.0-dirty",
+     "lib/drivers/mcp_common v1.18.0-dirty",
+     "lib/failure_injection v1.18.0-dirty",
+     "lib/gnss v1.18.0-dirty",
+     "lib/heatshrink v1.18.0-dirty",
+     "lib/hysteresis v1.18.0-dirty",
+     "lib/led v1.18.0-dirty",
+     "lib/mathlib v1.18.0-dirty",
+     "lib/mixer_module v1.18.0-dirty",
+     "lib/motion_planning v1.18.0-dirty",
+     "lib/npfg v1.18.0-dirty",
+     "lib/fw_performance_model v1.18.0-dirty",
+     "lib/pid v1.18.0-dirty",
+     "lib/pure_pursuit v1.18.0-dirty",
+     "lib/rate_control v1.18.0-dirty",
+     "lib/ringbuffer v1.18.0-dirty",
+     "lib/rover_control v1.18.0-dirty",
+     "lib/rtl v1.18.0-dirty",
+     "lib/sensor_calibration v1.18.0-dirty",
+     "lib/slew_rate v1.18.0-dirty",
+     "lib/sticks v1.18.0-dirty",
+     "lib/stick_yaw v1.18.0-dirty",
+     "lib/systemlib v1.18.0-dirty",
+     "lib/system_identification v1.18.0-dirty",
+     "lib/tecs v1.18.0-dirty",
+     "lib/terrain_estimation v1.18.0-dirty",
+     "lib/timesync v1.18.0-dirty",
+     "lib/tunes v1.18.0-dirty",
+     "lib/variable_length_ringbuffer v1.18.0-dirty",
+     "lib/weather_vane v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/gpio/mcp v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/srgbled v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/adc v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_critmon v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_reset v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/dshot v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/hrt v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/led_pwm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/io_pins v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/spi v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/version v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial v1.18.0-dirty",
+     "platforms/common/uORB v1.18.0-dirty",
+     "platforms/common/px4_work_queue v1.18.0-dirty",
+     "drivers/adc/ads1115 v1.18.0-dirty",
+     "drivers/adc/board_adc v1.18.0-dirty",
+     "drivers/barometer/bmp388 v1.18.0-dirty",
+     "drivers/barometer/bmp581 v1.18.0-dirty",
+     "drivers/barometer/invensense/icp201xx v1.18.0-dirty",
+     "drivers/camera_capture v1.18.0-dirty",
+     "drivers/camera_trigger v1.18.0-dirty",
+     "drivers/cdcacm_autostart v1.18.0-dirty",
+     "drivers/differential_pressure/ms4525do v1.18.0-dirty",
+     "drivers/differential_pressure/ms5525dso v1.18.0-dirty",
+     "drivers/differential_pressure/sdp3x v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_i2c v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_serial v1.18.0-dirty",
+     "drivers/distance_sensor/ll40ls v1.18.0-dirty",
+     "drivers/distance_sensor/tf02pro v1.18.0-dirty",
+     "drivers/distance_sensor/tfmini v1.18.0-dirty",
+     "drivers/distance_sensor/ulanding_radar v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l0x v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l1x v1.18.0-dirty",
+     "drivers/dshot v1.18.0-dirty",
+     "drivers/gnss/septentrio v1.18.0-dirty",
+     "drivers/gps v1.18.0-dirty",
+     "drivers/heater v1.18.0-dirty",
+     "drivers/imu/analog_devices/adis16470 v1.18.0-dirty",
+     "drivers/imu/bosch/bmi088 v1.18.0-dirty",
+     "drivers/imu/invensense/icm20649 v1.18.0-dirty",
+     "drivers/imu/invensense/icm42670p v1.18.0-dirty",
+     "drivers/imu/invensense/icm42688p v1.18.0-dirty",
+     "drivers/imu/invensense/icm45686 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42652 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42653 v1.18.0-dirty",
+     "drivers/imu/st/lsm6dsv v1.18.0-dirty",
+     "drivers/lights/rgbled v1.18.0-dirty",
+     "drivers/lights/rgbled_aw2023 v1.18.0-dirty",
+     "drivers/lights/rgbled_is31fl3195 v1.18.0-dirty",
+     "drivers/lights/rgbled_lp5562 v1.18.0-dirty",
+     "drivers/lights/rgbled_ncp5623c v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak09916 v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak8963 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm150 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm350 v1.18.0-dirty",
+     "drivers/magnetometer/hmc5883 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8308 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8310 v1.18.0-dirty",
+     "drivers/magnetometer/lis3mdl v1.18.0-dirty",
+     "drivers/magnetometer/lsm303agr v1.18.0-dirty",
+     "drivers/magnetometer/memsic/mmc5983ma v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883l v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883p v1.18.0-dirty",
+     "drivers/magnetometer/rm3100 v1.18.0-dirty",
+     "drivers/magnetometer/st/iis2mdc v1.18.0-dirty",
+     "drivers/magnetometer/voltafield/af9838 v1.18.0-dirty",
+     "drivers/osd/msp_osd/MessageDisplay v1.18.0-dirty",
+     "drivers/osd/msp_osd v1.18.0-dirty",
+     "drivers/power_monitor/ina226 v1.18.0-dirty",
+     "drivers/power_monitor/ina228 v1.18.0-dirty",
+     "drivers/power_monitor/ina238 v1.18.0-dirty",
+     "drivers/pwm_input v1.18.0-dirty",
+     "drivers/pwm_out v1.18.0-dirty",
+     "drivers/px4io v1.18.0-dirty",
+     "drivers/rc/crsf_rc v1.18.0-dirty",
+     "drivers/rc/dsm_rc v1.18.0-dirty",
+     "drivers/rc/ghst_rc v1.18.0-dirty",
+     "drivers/rc/sbus_rc v1.18.0-dirty",
+     "drivers/safety_button v1.18.0-dirty",
+     "drivers/tone_alarm v1.18.0-dirty",
+     "drivers/uavcan v1.18.0-dirty",
+     "modules/airspeed_selector v1.18.0-dirty",
+     "modules/battery_status v1.18.0-dirty",
+     "modules/camera_feedback v1.18.0-dirty",
+     "modules/commander/Arming/ArmAuthorization v1.18.0-dirty",
+     "modules/commander/failsafe v1.18.0-dirty",
+     "modules/commander/failure_detector v1.18.0-dirty",
+     "modules/commander/HealthAndArmingChecks v1.18.0-dirty",
+     "modules/commander/MulticopterThrowLaunch v1.18.0-dirty",
+     "modules/commander v1.18.0-dirty",
+     "modules/control_allocator/VehicleActuatorEffectiveness v1.18.0-dirty",
+     "modules/control_allocator v1.18.0-dirty",
+     "modules/dataman v1.18.0-dirty",
+     "modules/ekf2 v1.18.0-dirty",
+     "modules/esc_battery v1.18.0-dirty",
+     "modules/events v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/FlightTask v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Utility v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Auto v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Descend v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Failsafe v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAcceleration v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAccelerationSlow v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitude v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualPosition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Transition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AltitudeCruise v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Orbit v1.18.0-dirty",
+     "modules/flight_mode_manager v1.18.0-dirty",
+     "modules/fw_att_control v1.18.0-dirty",
+     "modules/fw_autotune_attitude_control v1.18.0-dirty",
+     "modules/fw_lateral_longitudinal_control v1.18.0-dirty",
+     "modules/fw_mode_manager/launchdetection v1.18.0-dirty",
+     "modules/fw_mode_manager/runway_takeoff v1.18.0-dirty",
+     "modules/fw_mode_manager v1.18.0-dirty",
+     "modules/fw_rate_control v1.18.0-dirty",
+     "modules/gimbal v1.18.0-dirty",
+     "modules/gyro_calibration v1.18.0-dirty",
+     "modules/hardfault_stream v1.18.0-dirty",
+     "modules/land_detector v1.18.0-dirty",
+     "modules/landing_target_estimator v1.18.0-dirty",
+     "modules/load_mon v1.18.0-dirty",
+     "modules/logger v1.18.0-dirty",
+     "modules/mag_bias_estimator v1.18.0-dirty",
+     "modules/manual_control v1.18.0-dirty",
+     "modules/mavlink v1.18.0-dirty",
+     "modules/mc_att_control/AttitudeControl v1.18.0-dirty",
+     "modules/mc_att_control v1.18.0-dirty",
+     "modules/mc_autotune_attitude_control v1.18.0-dirty",
+     "modules/mc_hover_thrust_estimator v1.18.0-dirty",
+     "modules/mc_pos_control/GotoControl v1.18.0-dirty",
+     "modules/mc_pos_control/PositionControl v1.18.0-dirty",
+     "modules/mc_pos_control/Takeoff v1.18.0-dirty",
+     "modules/mc_pos_control v1.18.0-dirty",
+     "modules/mc_rate_control v1.18.0-dirty",
+     "modules/navigator/MissionFeasibility v1.18.0-dirty",
+     "modules/navigator v1.18.0-dirty",
+     "modules/rc_update v1.18.0-dirty",
+     "modules/sensors/data_validator v1.18.0-dirty",
+     "modules/sensors/vehicle_acceleration v1.18.0-dirty",
+     "modules/sensors/vehicle_imu v1.18.0-dirty",
+     "modules/sensors/vehicle_air_data v1.18.0-dirty",
+     "modules/sensors/vehicle_angular_velocity v1.18.0-dirty",
+     "modules/sensors/vehicle_gps_position v1.18.0-dirty",
+     "modules/sensors/vehicle_magnetometer v1.18.0-dirty",
+     "modules/sensors/vehicle_optical_flow v1.18.0-dirty",
+     "modules/sensors v1.18.0-dirty",
+     "modules/uxrce_dds_client v1.18.0-dirty",
+     "modules/vtol_att_control v1.18.0-dirty",
+     "systemcmds/actuator_test v1.18.0-dirty",
+     "systemcmds/bsondump v1.18.0-dirty",
+     "systemcmds/dmesg v1.18.0-dirty",
+     "systemcmds/gpio v1.18.0-dirty",
+     "systemcmds/hardfault_log v1.18.0-dirty",
+     "systemcmds/i2c_launcher v1.18.0-dirty",
+     "systemcmds/i2cdetect v1.18.0-dirty",
+     "systemcmds/led_control v1.18.0-dirty",
+     "systemcmds/mft v1.18.0-dirty",
+     "systemcmds/mtd v1.18.0-dirty",
+     "systemcmds/netman v1.18.0-dirty",
+     "systemcmds/nshterm v1.18.0-dirty",
+     "systemcmds/param v1.18.0-dirty",
+     "systemcmds/perf v1.18.0-dirty",
+     "systemcmds/reboot v1.18.0-dirty",
+     "systemcmds/system_time v1.18.0-dirty",
+     "systemcmds/top v1.18.0-dirty",
+     "systemcmds/topic_listener v1.18.0-dirty",
+     "systemcmds/tune_control v1.18.0-dirty",
+     "systemcmds/uorb v1.18.0-dirty",
+     "systemcmds/ver v1.18.0-dirty",
+     "systemcmds/work_queue v1.18.0-dirty",
+     "lib/events v1.18.0-dirty",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "executable",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "archive",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "structured",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "sourceUri",
+    "kind": "additional",
+    "present": 0,
+    "total": 273,
+    "missing": [
+     "px4_fmu-v6x_default v1.18.0-dirty",
+     "mavlink f9cb1f9e482977446c3dd953a16368d4834c6aa5",
+     "PX4-GPSDrivers 3d2f8d87fa152182adc1e1c0dd07dc633678e269",
+     "NuttX 3cc0c49601597d4a0c4df43b134b0dbc633dd04c",
+     "NuttX-apps e37940d8535f603a16b8f6f21c21edaf584218aa",
+     "libevents 9ef591c447fe0386d698bf6fb9a6d27e43988ee4",
+     "Micro-XRCE-DDS-Client 711aef423edd1820347b866d1e4164832df35d04",
+     "heatshrink 052e6de72f67f1777198bce98f3de62f7f3c16a0",
+     "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+     "DSDL 993be80a62ec957c01fb41115b83663959a49f46",
+     "pydronecan 19fdf2e5b383243ccdb1094edae0603cf11469e8",
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "lib/adsb v1.18.0-dirty",
+     "lib/airspeed v1.18.0-dirty",
+     "lib/atmosphere v1.18.0-dirty",
+     "lib/battery v1.18.0-dirty",
+     "lib/button v1.18.0-dirty",
+     "lib/cdev v1.18.0-dirty",
+     "lib/circuit_breaker v1.18.0-dirty",
+     "lib/clock_offset_estimator v1.18.0-dirty",
+     "lib/collision_prevention v1.18.0-dirty",
+     "lib/control_allocation/control_allocation v1.18.0-dirty",
+     "lib/control_allocation/actuator_effectiveness v1.18.0-dirty",
+     "lib/controllib v1.18.0-dirty",
+     "lib/conversion v1.18.0-dirty",
+     "lib/dataman_client v1.18.0-dirty",
+     "lib/drivers/accelerometer v1.18.0-dirty",
+     "lib/drivers/barometer v1.18.0-dirty",
+     "lib/drivers/device v1.18.0-dirty",
+     "lib/drivers/gyroscope v1.18.0-dirty",
+     "lib/drivers/led v1.18.0-dirty",
+     "lib/drivers/magnetometer v1.18.0-dirty",
+     "lib/drivers/rangefinder v1.18.0-dirty",
+     "lib/drivers/smbus v1.18.0-dirty",
+     "lib/drivers/smbus_sbs v1.18.0-dirty",
+     "lib/drivers/mcp_common v1.18.0-dirty",
+     "lib/failure_injection v1.18.0-dirty",
+     "lib/gnss v1.18.0-dirty",
+     "lib/heatshrink v1.18.0-dirty",
+     "lib/hysteresis v1.18.0-dirty",
+     "lib/led v1.18.0-dirty",
+     "lib/mathlib v1.18.0-dirty",
+     "lib/mixer_module v1.18.0-dirty",
+     "lib/motion_planning v1.18.0-dirty",
+     "lib/npfg v1.18.0-dirty",
+     "lib/fw_performance_model v1.18.0-dirty",
+     "lib/pid v1.18.0-dirty",
+     "lib/pure_pursuit v1.18.0-dirty",
+     "lib/rate_control v1.18.0-dirty",
+     "lib/ringbuffer v1.18.0-dirty",
+     "lib/rover_control v1.18.0-dirty",
+     "lib/rtl v1.18.0-dirty",
+     "lib/sensor_calibration v1.18.0-dirty",
+     "lib/slew_rate v1.18.0-dirty",
+     "lib/sticks v1.18.0-dirty",
+     "lib/stick_yaw v1.18.0-dirty",
+     "lib/systemlib v1.18.0-dirty",
+     "lib/system_identification v1.18.0-dirty",
+     "lib/tecs v1.18.0-dirty",
+     "lib/terrain_estimation v1.18.0-dirty",
+     "lib/timesync v1.18.0-dirty",
+     "lib/tunes v1.18.0-dirty",
+     "lib/variable_length_ringbuffer v1.18.0-dirty",
+     "lib/weather_vane v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/gpio/mcp v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/srgbled v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/adc v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_critmon v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_reset v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/dshot v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/hrt v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/led_pwm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/io_pins v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/spi v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/version v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial v1.18.0-dirty",
+     "platforms/common/uORB v1.18.0-dirty",
+     "platforms/common/px4_work_queue v1.18.0-dirty",
+     "drivers/adc/ads1115 v1.18.0-dirty",
+     "drivers/adc/board_adc v1.18.0-dirty",
+     "drivers/barometer/bmp388 v1.18.0-dirty",
+     "drivers/barometer/bmp581 v1.18.0-dirty",
+     "drivers/barometer/invensense/icp201xx v1.18.0-dirty",
+     "drivers/camera_capture v1.18.0-dirty",
+     "drivers/camera_trigger v1.18.0-dirty",
+     "drivers/cdcacm_autostart v1.18.0-dirty",
+     "drivers/differential_pressure/ms4525do v1.18.0-dirty",
+     "drivers/differential_pressure/ms5525dso v1.18.0-dirty",
+     "drivers/differential_pressure/sdp3x v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_i2c v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_serial v1.18.0-dirty",
+     "drivers/distance_sensor/ll40ls v1.18.0-dirty",
+     "drivers/distance_sensor/tf02pro v1.18.0-dirty",
+     "drivers/distance_sensor/tfmini v1.18.0-dirty",
+     "drivers/distance_sensor/ulanding_radar v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l0x v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l1x v1.18.0-dirty",
+     "drivers/dshot v1.18.0-dirty",
+     "drivers/gnss/septentrio v1.18.0-dirty",
+     "drivers/gps v1.18.0-dirty",
+     "drivers/heater v1.18.0-dirty",
+     "drivers/imu/analog_devices/adis16470 v1.18.0-dirty",
+     "drivers/imu/bosch/bmi088 v1.18.0-dirty",
+     "drivers/imu/invensense/icm20649 v1.18.0-dirty",
+     "drivers/imu/invensense/icm42670p v1.18.0-dirty",
+     "drivers/imu/invensense/icm42688p v1.18.0-dirty",
+     "drivers/imu/invensense/icm45686 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42652 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42653 v1.18.0-dirty",
+     "drivers/imu/st/lsm6dsv v1.18.0-dirty",
+     "drivers/lights/rgbled v1.18.0-dirty",
+     "drivers/lights/rgbled_aw2023 v1.18.0-dirty",
+     "drivers/lights/rgbled_is31fl3195 v1.18.0-dirty",
+     "drivers/lights/rgbled_lp5562 v1.18.0-dirty",
+     "drivers/lights/rgbled_ncp5623c v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak09916 v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak8963 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm150 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm350 v1.18.0-dirty",
+     "drivers/magnetometer/hmc5883 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8308 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8310 v1.18.0-dirty",
+     "drivers/magnetometer/lis3mdl v1.18.0-dirty",
+     "drivers/magnetometer/lsm303agr v1.18.0-dirty",
+     "drivers/magnetometer/memsic/mmc5983ma v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883l v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883p v1.18.0-dirty",
+     "drivers/magnetometer/rm3100 v1.18.0-dirty",
+     "drivers/magnetometer/st/iis2mdc v1.18.0-dirty",
+     "drivers/magnetometer/voltafield/af9838 v1.18.0-dirty",
+     "drivers/osd/msp_osd/MessageDisplay v1.18.0-dirty",
+     "drivers/osd/msp_osd v1.18.0-dirty",
+     "drivers/power_monitor/ina226 v1.18.0-dirty",
+     "drivers/power_monitor/ina228 v1.18.0-dirty",
+     "drivers/power_monitor/ina238 v1.18.0-dirty",
+     "drivers/pwm_input v1.18.0-dirty",
+     "drivers/pwm_out v1.18.0-dirty",
+     "drivers/px4io v1.18.0-dirty",
+     "drivers/rc/crsf_rc v1.18.0-dirty",
+     "drivers/rc/dsm_rc v1.18.0-dirty",
+     "drivers/rc/ghst_rc v1.18.0-dirty",
+     "drivers/rc/sbus_rc v1.18.0-dirty",
+     "drivers/safety_button v1.18.0-dirty",
+     "drivers/tone_alarm v1.18.0-dirty",
+     "drivers/uavcan v1.18.0-dirty",
+     "modules/airspeed_selector v1.18.0-dirty",
+     "modules/battery_status v1.18.0-dirty",
+     "modules/camera_feedback v1.18.0-dirty",
+     "modules/commander/Arming/ArmAuthorization v1.18.0-dirty",
+     "modules/commander/failsafe v1.18.0-dirty",
+     "modules/commander/failure_detector v1.18.0-dirty",
+     "modules/commander/HealthAndArmingChecks v1.18.0-dirty",
+     "modules/commander/MulticopterThrowLaunch v1.18.0-dirty",
+     "modules/commander v1.18.0-dirty",
+     "modules/control_allocator/VehicleActuatorEffectiveness v1.18.0-dirty",
+     "modules/control_allocator v1.18.0-dirty",
+     "modules/dataman v1.18.0-dirty",
+     "modules/ekf2 v1.18.0-dirty",
+     "modules/esc_battery v1.18.0-dirty",
+     "modules/events v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/FlightTask v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Utility v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Auto v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Descend v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Failsafe v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAcceleration v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAccelerationSlow v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitude v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualPosition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Transition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AltitudeCruise v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Orbit v1.18.0-dirty",
+     "modules/flight_mode_manager v1.18.0-dirty",
+     "modules/fw_att_control v1.18.0-dirty",
+     "modules/fw_autotune_attitude_control v1.18.0-dirty",
+     "modules/fw_lateral_longitudinal_control v1.18.0-dirty",
+     "modules/fw_mode_manager/launchdetection v1.18.0-dirty",
+     "modules/fw_mode_manager/runway_takeoff v1.18.0-dirty",
+     "modules/fw_mode_manager v1.18.0-dirty",
+     "modules/fw_rate_control v1.18.0-dirty",
+     "modules/gimbal v1.18.0-dirty",
+     "modules/gyro_calibration v1.18.0-dirty",
+     "modules/hardfault_stream v1.18.0-dirty",
+     "modules/land_detector v1.18.0-dirty",
+     "modules/landing_target_estimator v1.18.0-dirty",
+     "modules/load_mon v1.18.0-dirty",
+     "modules/logger v1.18.0-dirty",
+     "modules/mag_bias_estimator v1.18.0-dirty",
+     "modules/manual_control v1.18.0-dirty",
+     "modules/mavlink v1.18.0-dirty",
+     "modules/mc_att_control/AttitudeControl v1.18.0-dirty",
+     "modules/mc_att_control v1.18.0-dirty",
+     "modules/mc_autotune_attitude_control v1.18.0-dirty",
+     "modules/mc_hover_thrust_estimator v1.18.0-dirty",
+     "modules/mc_pos_control/GotoControl v1.18.0-dirty",
+     "modules/mc_pos_control/PositionControl v1.18.0-dirty",
+     "modules/mc_pos_control/Takeoff v1.18.0-dirty",
+     "modules/mc_pos_control v1.18.0-dirty",
+     "modules/mc_rate_control v1.18.0-dirty",
+     "modules/navigator/MissionFeasibility v1.18.0-dirty",
+     "modules/navigator v1.18.0-dirty",
+     "modules/rc_update v1.18.0-dirty",
+     "modules/sensors/data_validator v1.18.0-dirty",
+     "modules/sensors/vehicle_acceleration v1.18.0-dirty",
+     "modules/sensors/vehicle_imu v1.18.0-dirty",
+     "modules/sensors/vehicle_air_data v1.18.0-dirty",
+     "modules/sensors/vehicle_angular_velocity v1.18.0-dirty",
+     "modules/sensors/vehicle_gps_position v1.18.0-dirty",
+     "modules/sensors/vehicle_magnetometer v1.18.0-dirty",
+     "modules/sensors/vehicle_optical_flow v1.18.0-dirty",
+     "modules/sensors v1.18.0-dirty",
+     "modules/uxrce_dds_client v1.18.0-dirty",
+     "modules/vtol_att_control v1.18.0-dirty",
+     "systemcmds/actuator_test v1.18.0-dirty",
+     "systemcmds/bsondump v1.18.0-dirty",
+     "systemcmds/dmesg v1.18.0-dirty",
+     "systemcmds/gpio v1.18.0-dirty",
+     "systemcmds/hardfault_log v1.18.0-dirty",
+     "systemcmds/i2c_launcher v1.18.0-dirty",
+     "systemcmds/i2cdetect v1.18.0-dirty",
+     "systemcmds/led_control v1.18.0-dirty",
+     "systemcmds/mft v1.18.0-dirty",
+     "systemcmds/mtd v1.18.0-dirty",
+     "systemcmds/netman v1.18.0-dirty",
+     "systemcmds/nshterm v1.18.0-dirty",
+     "systemcmds/param v1.18.0-dirty",
+     "systemcmds/perf v1.18.0-dirty",
+     "systemcmds/reboot v1.18.0-dirty",
+     "systemcmds/system_time v1.18.0-dirty",
+     "systemcmds/top v1.18.0-dirty",
+     "systemcmds/topic_listener v1.18.0-dirty",
+     "systemcmds/tune_control v1.18.0-dirty",
+     "systemcmds/uorb v1.18.0-dirty",
+     "systemcmds/ver v1.18.0-dirty",
+     "systemcmds/work_queue v1.18.0-dirty",
+     "lib/events v1.18.0-dirty",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "deployableUri",
+    "kind": "additional",
+    "present": 272,
+    "total": 273,
+    "missing": [
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "identifiers",
+    "kind": "additional",
+    "present": 42,
+    "total": 273,
+    "missing": [
+     "lib/adsb v1.18.0-dirty",
+     "lib/airspeed v1.18.0-dirty",
+     "lib/atmosphere v1.18.0-dirty",
+     "lib/battery v1.18.0-dirty",
+     "lib/button v1.18.0-dirty",
+     "lib/cdev v1.18.0-dirty",
+     "lib/circuit_breaker v1.18.0-dirty",
+     "lib/clock_offset_estimator v1.18.0-dirty",
+     "lib/collision_prevention v1.18.0-dirty",
+     "lib/control_allocation/control_allocation v1.18.0-dirty",
+     "lib/control_allocation/actuator_effectiveness v1.18.0-dirty",
+     "lib/controllib v1.18.0-dirty",
+     "lib/conversion v1.18.0-dirty",
+     "lib/dataman_client v1.18.0-dirty",
+     "lib/drivers/accelerometer v1.18.0-dirty",
+     "lib/drivers/barometer v1.18.0-dirty",
+     "lib/drivers/device v1.18.0-dirty",
+     "lib/drivers/gyroscope v1.18.0-dirty",
+     "lib/drivers/led v1.18.0-dirty",
+     "lib/drivers/magnetometer v1.18.0-dirty",
+     "lib/drivers/rangefinder v1.18.0-dirty",
+     "lib/drivers/smbus v1.18.0-dirty",
+     "lib/drivers/smbus_sbs v1.18.0-dirty",
+     "lib/drivers/mcp_common v1.18.0-dirty",
+     "lib/failure_injection v1.18.0-dirty",
+     "lib/gnss v1.18.0-dirty",
+     "lib/heatshrink v1.18.0-dirty",
+     "lib/hysteresis v1.18.0-dirty",
+     "lib/led v1.18.0-dirty",
+     "lib/mathlib v1.18.0-dirty",
+     "lib/mixer_module v1.18.0-dirty",
+     "lib/motion_planning v1.18.0-dirty",
+     "lib/npfg v1.18.0-dirty",
+     "lib/fw_performance_model v1.18.0-dirty",
+     "lib/pid v1.18.0-dirty",
+     "lib/pure_pursuit v1.18.0-dirty",
+     "lib/rate_control v1.18.0-dirty",
+     "lib/ringbuffer v1.18.0-dirty",
+     "lib/rover_control v1.18.0-dirty",
+     "lib/rtl v1.18.0-dirty",
+     "lib/sensor_calibration v1.18.0-dirty",
+     "lib/slew_rate v1.18.0-dirty",
+     "lib/sticks v1.18.0-dirty",
+     "lib/stick_yaw v1.18.0-dirty",
+     "lib/systemlib v1.18.0-dirty",
+     "lib/system_identification v1.18.0-dirty",
+     "lib/tecs v1.18.0-dirty",
+     "lib/terrain_estimation v1.18.0-dirty",
+     "lib/timesync v1.18.0-dirty",
+     "lib/tunes v1.18.0-dirty",
+     "lib/variable_length_ringbuffer v1.18.0-dirty",
+     "lib/weather_vane v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/gpio/mcp v1.18.0-dirty",
+     "platforms/nuttx/src/px4/common/srgbled v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/adc v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_critmon v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/board_reset v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/dshot v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/hrt v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/led_pwm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/io_pins v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/spi v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32_common/version v1.18.0-dirty",
+     "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial v1.18.0-dirty",
+     "platforms/common/uORB v1.18.0-dirty",
+     "platforms/common/px4_work_queue v1.18.0-dirty",
+     "drivers/adc/ads1115 v1.18.0-dirty",
+     "drivers/adc/board_adc v1.18.0-dirty",
+     "drivers/barometer/bmp388 v1.18.0-dirty",
+     "drivers/barometer/bmp581 v1.18.0-dirty",
+     "drivers/barometer/invensense/icp201xx v1.18.0-dirty",
+     "drivers/camera_capture v1.18.0-dirty",
+     "drivers/camera_trigger v1.18.0-dirty",
+     "drivers/cdcacm_autostart v1.18.0-dirty",
+     "drivers/differential_pressure/ms4525do v1.18.0-dirty",
+     "drivers/differential_pressure/ms5525dso v1.18.0-dirty",
+     "drivers/differential_pressure/sdp3x v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_i2c v1.18.0-dirty",
+     "drivers/distance_sensor/lightware_laser_serial v1.18.0-dirty",
+     "drivers/distance_sensor/ll40ls v1.18.0-dirty",
+     "drivers/distance_sensor/tf02pro v1.18.0-dirty",
+     "drivers/distance_sensor/tfmini v1.18.0-dirty",
+     "drivers/distance_sensor/ulanding_radar v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l0x v1.18.0-dirty",
+     "drivers/distance_sensor/vl53l1x v1.18.0-dirty",
+     "drivers/dshot v1.18.0-dirty",
+     "drivers/gnss/septentrio v1.18.0-dirty",
+     "drivers/gps v1.18.0-dirty",
+     "drivers/heater v1.18.0-dirty",
+     "drivers/imu/analog_devices/adis16470 v1.18.0-dirty",
+     "drivers/imu/bosch/bmi088 v1.18.0-dirty",
+     "drivers/imu/invensense/icm20649 v1.18.0-dirty",
+     "drivers/imu/invensense/icm42670p v1.18.0-dirty",
+     "drivers/imu/invensense/icm42688p v1.18.0-dirty",
+     "drivers/imu/invensense/icm45686 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42652 v1.18.0-dirty",
+     "drivers/imu/invensense/iim42653 v1.18.0-dirty",
+     "drivers/imu/st/lsm6dsv v1.18.0-dirty",
+     "drivers/lights/rgbled v1.18.0-dirty",
+     "drivers/lights/rgbled_aw2023 v1.18.0-dirty",
+     "drivers/lights/rgbled_is31fl3195 v1.18.0-dirty",
+     "drivers/lights/rgbled_lp5562 v1.18.0-dirty",
+     "drivers/lights/rgbled_ncp5623c v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak09916 v1.18.0-dirty",
+     "drivers/magnetometer/akm/ak8963 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm150 v1.18.0-dirty",
+     "drivers/magnetometer/bosch/bmm350 v1.18.0-dirty",
+     "drivers/magnetometer/hmc5883 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8308 v1.18.0-dirty",
+     "drivers/magnetometer/isentek/ist8310 v1.18.0-dirty",
+     "drivers/magnetometer/lis3mdl v1.18.0-dirty",
+     "drivers/magnetometer/lsm303agr v1.18.0-dirty",
+     "drivers/magnetometer/memsic/mmc5983ma v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883l v1.18.0-dirty",
+     "drivers/magnetometer/qmc5883p v1.18.0-dirty",
+     "drivers/magnetometer/rm3100 v1.18.0-dirty",
+     "drivers/magnetometer/st/iis2mdc v1.18.0-dirty",
+     "drivers/magnetometer/voltafield/af9838 v1.18.0-dirty",
+     "drivers/osd/msp_osd/MessageDisplay v1.18.0-dirty",
+     "drivers/osd/msp_osd v1.18.0-dirty",
+     "drivers/power_monitor/ina226 v1.18.0-dirty",
+     "drivers/power_monitor/ina228 v1.18.0-dirty",
+     "drivers/power_monitor/ina238 v1.18.0-dirty",
+     "drivers/pwm_input v1.18.0-dirty",
+     "drivers/pwm_out v1.18.0-dirty",
+     "drivers/px4io v1.18.0-dirty",
+     "drivers/rc/crsf_rc v1.18.0-dirty",
+     "drivers/rc/dsm_rc v1.18.0-dirty",
+     "drivers/rc/ghst_rc v1.18.0-dirty",
+     "drivers/rc/sbus_rc v1.18.0-dirty",
+     "drivers/safety_button v1.18.0-dirty",
+     "drivers/tone_alarm v1.18.0-dirty",
+     "drivers/uavcan v1.18.0-dirty",
+     "modules/airspeed_selector v1.18.0-dirty",
+     "modules/battery_status v1.18.0-dirty",
+     "modules/camera_feedback v1.18.0-dirty",
+     "modules/commander/Arming/ArmAuthorization v1.18.0-dirty",
+     "modules/commander/failsafe v1.18.0-dirty",
+     "modules/commander/failure_detector v1.18.0-dirty",
+     "modules/commander/HealthAndArmingChecks v1.18.0-dirty",
+     "modules/commander/MulticopterThrowLaunch v1.18.0-dirty",
+     "modules/commander v1.18.0-dirty",
+     "modules/control_allocator/VehicleActuatorEffectiveness v1.18.0-dirty",
+     "modules/control_allocator v1.18.0-dirty",
+     "modules/dataman v1.18.0-dirty",
+     "modules/ekf2 v1.18.0-dirty",
+     "modules/esc_battery v1.18.0-dirty",
+     "modules/events v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/FlightTask v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Utility v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Auto v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Descend v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Failsafe v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAcceleration v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAccelerationSlow v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitude v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/ManualPosition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Transition v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AltitudeCruise v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/AutoFollowTarget v1.18.0-dirty",
+     "modules/flight_mode_manager/tasks/Orbit v1.18.0-dirty",
+     "modules/flight_mode_manager v1.18.0-dirty",
+     "modules/fw_att_control v1.18.0-dirty",
+     "modules/fw_autotune_attitude_control v1.18.0-dirty",
+     "modules/fw_lateral_longitudinal_control v1.18.0-dirty",
+     "modules/fw_mode_manager/launchdetection v1.18.0-dirty",
+     "modules/fw_mode_manager/runway_takeoff v1.18.0-dirty",
+     "modules/fw_mode_manager v1.18.0-dirty",
+     "modules/fw_rate_control v1.18.0-dirty",
+     "modules/gimbal v1.18.0-dirty",
+     "modules/gyro_calibration v1.18.0-dirty",
+     "modules/hardfault_stream v1.18.0-dirty",
+     "modules/land_detector v1.18.0-dirty",
+     "modules/landing_target_estimator v1.18.0-dirty",
+     "modules/load_mon v1.18.0-dirty",
+     "modules/logger v1.18.0-dirty",
+     "modules/mag_bias_estimator v1.18.0-dirty",
+     "modules/manual_control v1.18.0-dirty",
+     "modules/mavlink v1.18.0-dirty",
+     "modules/mc_att_control/AttitudeControl v1.18.0-dirty",
+     "modules/mc_att_control v1.18.0-dirty",
+     "modules/mc_autotune_attitude_control v1.18.0-dirty",
+     "modules/mc_hover_thrust_estimator v1.18.0-dirty",
+     "modules/mc_pos_control/GotoControl v1.18.0-dirty",
+     "modules/mc_pos_control/PositionControl v1.18.0-dirty",
+     "modules/mc_pos_control/Takeoff v1.18.0-dirty",
+     "modules/mc_pos_control v1.18.0-dirty",
+     "modules/mc_rate_control v1.18.0-dirty",
+     "modules/navigator/MissionFeasibility v1.18.0-dirty",
+     "modules/navigator v1.18.0-dirty",
+     "modules/rc_update v1.18.0-dirty",
+     "modules/sensors/data_validator v1.18.0-dirty",
+     "modules/sensors/vehicle_acceleration v1.18.0-dirty",
+     "modules/sensors/vehicle_imu v1.18.0-dirty",
+     "modules/sensors/vehicle_air_data v1.18.0-dirty",
+     "modules/sensors/vehicle_angular_velocity v1.18.0-dirty",
+     "modules/sensors/vehicle_gps_position v1.18.0-dirty",
+     "modules/sensors/vehicle_magnetometer v1.18.0-dirty",
+     "modules/sensors/vehicle_optical_flow v1.18.0-dirty",
+     "modules/sensors v1.18.0-dirty",
+     "modules/uxrce_dds_client v1.18.0-dirty",
+     "modules/vtol_att_control v1.18.0-dirty",
+     "systemcmds/actuator_test v1.18.0-dirty",
+     "systemcmds/bsondump v1.18.0-dirty",
+     "systemcmds/dmesg v1.18.0-dirty",
+     "systemcmds/gpio v1.18.0-dirty",
+     "systemcmds/hardfault_log v1.18.0-dirty",
+     "systemcmds/i2c_launcher v1.18.0-dirty",
+     "systemcmds/i2cdetect v1.18.0-dirty",
+     "systemcmds/led_control v1.18.0-dirty",
+     "systemcmds/mft v1.18.0-dirty",
+     "systemcmds/mtd v1.18.0-dirty",
+     "systemcmds/netman v1.18.0-dirty",
+     "systemcmds/nshterm v1.18.0-dirty",
+     "systemcmds/param v1.18.0-dirty",
+     "systemcmds/perf v1.18.0-dirty",
+     "systemcmds/reboot v1.18.0-dirty",
+     "systemcmds/system_time v1.18.0-dirty",
+     "systemcmds/top v1.18.0-dirty",
+     "systemcmds/topic_listener v1.18.0-dirty",
+     "systemcmds/tune_control v1.18.0-dirty",
+     "systemcmds/uorb v1.18.0-dirty",
+     "systemcmds/ver v1.18.0-dirty",
+     "systemcmds/work_queue v1.18.0-dirty",
+     "lib/events v1.18.0-dirty",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   },
+   {
+    "id": "licenceDeclared",
+    "kind": "additional",
+    "present": 240,
+    "total": 273,
+    "missing": [
+     "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+     "argcomplete NOASSERTION",
+     "cerberus NOASSERTION",
+     "coverage NOASSERTION",
+     "empy >=3.3,<4",
+     "future NOASSERTION",
+     "jinja2 >=2.8",
+     "jsonschema NOASSERTION",
+     "kconfiglib NOASSERTION",
+     "lark NOASSERTION",
+     "lxml NOASSERTION",
+     "matplotlib >=3.0",
+     "numpy >=1.13",
+     "nunavut >=1.1.0",
+     "packaging NOASSERTION",
+     "pandas >=0.21",
+     "pkgconfig NOASSERTION",
+     "psutil NOASSERTION",
+     "pycryptodome NOASSERTION",
+     "pygments NOASSERTION",
+     "pymavlink NOASSERTION",
+     "pynacl NOASSERTION",
+     "pyros-genmsg NOASSERTION",
+     "pyserial NOASSERTION",
+     "pyulog >=0.5.0",
+     "pyyaml NOASSERTION",
+     "requests NOASSERTION",
+     "setuptools >=39.2.0,<=81.0.0",
+     "six >=1.12.0",
+     "sympy >=1.10.1",
+     "toml >=0.9",
+     "wheel >=0.31.1",
+     "/usr/bin/arm-none-eabi-gcc NOASSERTION"
+    ]
+   }
+  ],
+  "components": [
+   {
+    "label": "px4_fmu-v6x_default v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "mavlink f9cb1f9e482977446c3dd953a16368d4834c6aa5",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "PX4-GPSDrivers 3d2f8d87fa152182adc1e1c0dd07dc633678e269",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "NuttX 3cc0c49601597d4a0c4df43b134b0dbc633dd04c",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "NuttX-apps e37940d8535f603a16b8f6f21c21edaf584218aa",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "libevents 9ef591c447fe0386d698bf6fb9a6d27e43988ee4",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "Micro-XRCE-DDS-Client 711aef423edd1820347b866d1e4164832df35d04",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "heatshrink 052e6de72f67f1777198bce98f3de62f7f3c16a0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "Micro-XRCE-DDS-Client c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "DSDL 993be80a62ec957c01fb41115b83663959a49f46",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "pydronecan 19fdf2e5b383243ccdb1094edae0603cf11469e8",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri"
+    ]
+   },
+   {
+    "label": "argcomplete NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "cerberus NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "coverage NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "empy >=3.3,<4",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "future NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "jinja2 >=2.8",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "jsonschema NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "kconfiglib NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "lark NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "lxml NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "matplotlib >=3.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "numpy >=1.13",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "nunavut >=1.1.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "packaging NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pandas >=0.21",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pkgconfig NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "psutil NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pycryptodome NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pygments NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pymavlink NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pynacl NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pyros-genmsg NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pyserial NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pyulog >=0.5.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pyyaml NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "requests NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "setuptools >=39.2.0,<=81.0.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "six >=1.12.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "sympy >=1.10.1",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "toml >=0.9",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "wheel >=0.31.1",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "lib/adsb v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/airspeed v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/atmosphere v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/battery v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/button v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/cdev v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/circuit_breaker v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/clock_offset_estimator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/collision_prevention v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/control_allocation/control_allocation v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/control_allocation/actuator_effectiveness v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/controllib v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/conversion v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/dataman_client v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/accelerometer v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/barometer v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/device v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/gyroscope v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/led v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/magnetometer v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/rangefinder v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/smbus v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/smbus_sbs v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/drivers/mcp_common v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/failure_injection v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/gnss v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/heatshrink v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/hysteresis v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/led v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/mathlib v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/mixer_module v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/motion_planning v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/npfg v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/fw_performance_model v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/pid v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/pure_pursuit v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/rate_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/ringbuffer v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/rover_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/rtl v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/sensor_calibration v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/slew_rate v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/sticks v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/stick_yaw v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/systemlib v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/system_identification v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/tecs v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/terrain_estimation v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/timesync v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/tunes v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/variable_length_ringbuffer v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/weather_vane v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/common/gpio/mcp v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/common/srgbled v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32h7/adc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/board_critmon v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/board_reset v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/dshot v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/hrt v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/led_pwm v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/io_pins v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/spi v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32_common/version v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/common/uORB v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "platforms/common/px4_work_queue v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/adc/ads1115 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/adc/board_adc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/barometer/bmp388 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/barometer/bmp581 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/barometer/invensense/icp201xx v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/camera_capture v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/camera_trigger v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/cdcacm_autostart v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/differential_pressure/ms4525do v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/differential_pressure/ms5525dso v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/differential_pressure/sdp3x v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/lightware_laser_i2c v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/lightware_laser_serial v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/ll40ls v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/tf02pro v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/tfmini v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/ulanding_radar v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/vl53l0x v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/distance_sensor/vl53l1x v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/dshot v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/gnss/septentrio v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/gps v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/heater v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/analog_devices/adis16470 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/bosch/bmi088 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/invensense/icm20649 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/invensense/icm42670p v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/invensense/icm42688p v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/invensense/icm45686 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/invensense/iim42652 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/invensense/iim42653 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/imu/st/lsm6dsv v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/lights/rgbled v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/lights/rgbled_aw2023 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/lights/rgbled_is31fl3195 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/lights/rgbled_lp5562 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/lights/rgbled_ncp5623c v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/akm/ak09916 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/akm/ak8963 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/bosch/bmm150 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/bosch/bmm350 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/hmc5883 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/isentek/ist8308 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/isentek/ist8310 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/lis3mdl v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/lsm303agr v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/memsic/mmc5983ma v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/qmc5883l v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/qmc5883p v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/rm3100 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/st/iis2mdc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/magnetometer/voltafield/af9838 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/osd/msp_osd/MessageDisplay v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/osd/msp_osd v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/power_monitor/ina226 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/power_monitor/ina228 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/power_monitor/ina238 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/pwm_input v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/pwm_out v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/px4io v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/rc/crsf_rc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/rc/dsm_rc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/rc/ghst_rc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/rc/sbus_rc v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/safety_button v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/tone_alarm v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "drivers/uavcan v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/airspeed_selector v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/battery_status v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/camera_feedback v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/commander/Arming/ArmAuthorization v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/commander/failsafe v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/commander/failure_detector v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/commander/HealthAndArmingChecks v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/commander/MulticopterThrowLaunch v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/commander v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/control_allocator/VehicleActuatorEffectiveness v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/control_allocator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/dataman v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/ekf2 v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/esc_battery v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/events v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/FlightTask v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/Utility v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/Auto v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/Descend v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/Failsafe v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/ManualAcceleration v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/ManualAccelerationSlow v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/ManualAltitude v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/ManualPosition v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/Transition v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/AltitudeCruise v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/AutoFollowTarget v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager/tasks/Orbit v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/flight_mode_manager v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_att_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_autotune_attitude_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_lateral_longitudinal_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_mode_manager/launchdetection v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_mode_manager/runway_takeoff v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_mode_manager v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/fw_rate_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/gimbal v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/gyro_calibration v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/hardfault_stream v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/land_detector v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/landing_target_estimator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/load_mon v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/logger v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mag_bias_estimator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/manual_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mavlink v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_att_control/AttitudeControl v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_att_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_autotune_attitude_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_hover_thrust_estimator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_pos_control/GotoControl v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_pos_control/PositionControl v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_pos_control/Takeoff v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_pos_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/mc_rate_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/navigator/MissionFeasibility v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/navigator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/rc_update v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/data_validator v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_acceleration v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_imu v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_air_data v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_angular_velocity v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_gps_position v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_magnetometer v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors/vehicle_optical_flow v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/sensors v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/uxrce_dds_client v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "modules/vtol_att_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/actuator_test v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/bsondump v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/dmesg v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/gpio v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/hardfault_log v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/i2c_launcher v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/i2cdetect v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/led_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/mft v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/mtd v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/netman v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/nshterm v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/param v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/perf v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/reboot v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/system_time v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/top v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/topic_listener v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/tune_control v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/uorb v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/ver v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "systemcmds/work_queue v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "lib/events v1.18.0-dirty",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "identifiers"
+    ]
+   },
+   {
+    "label": "/usr/bin/arm-none-eabi-gcc NOASSERTION",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "dependencies",
+     "licenceConcluded",
+     "hash",
+     "sourceUri",
+     "deployableUri",
+     "identifiers",
+     "licenceDeclared"
+    ]
+   }
+  ],
+  "licenceIds": {
+   "listVersion": "3.29.0",
+   "total": 240,
+   "valid": 240,
+   "elsewhere": 0,
+   "deprecated": 0,
+   "invalid": []
+  }
+ }
+}

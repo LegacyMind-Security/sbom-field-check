@@ -1,0 +1,162 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-07T12:00:00Z",
+    "manufacturer": {
+      "name": "Example Device GmbH",
+      "url": [
+        "https://device.example"
+      ]
+    },
+    "component": {
+      "type": "firmware",
+      "bom-ref": "fw",
+      "name": "sensor-fw",
+      "version": "2.4.1",
+      "manufacturer": {
+        "name": "Example Device GmbH",
+        "contact": [
+          {
+            "email": "psirt@device"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "name": "Example Device proprietary licence",
+            "acknowledgement": "concluded"
+          }
+        },
+        {
+          "license": {
+            "name": "Example Device proprietary licence",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:o:example:sensor-fw:2.4.1:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://device.example/fw/sensor-fw-2.4.1.bin",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+            }
+          ]
+        },
+        {
+          "type": "source-distribution",
+          "url": "https://device.example/src/sensor-fw-2.4.1.tar.gz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "sensor-fw-2.4.1.bin"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "lwip",
+      "name": "lwip",
+      "version": "2.2.1",
+      "manufacturer": {
+        "name": "lwIP project",
+        "url": [
+          "https://savannah.nongnu.org/projects/lwip/"
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "concluded"
+          }
+        },
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:generic/lwip@2.2.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.savannah.nongnu.org/releases/lwip/lwip-2.2.1.zip",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+            }
+          ]
+        },
+        {
+          "type": "source-distribution",
+          "url": "https://git.savannah.nongnu.org/cgit/lwip.git/tag/?h=STABLE-2_2_1_RELEASE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "liblwip.a"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "fw",
+      "dependsOn": [
+        "lwip"
+      ]
+    },
+    {
+      "ref": "lwip",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "complete",
+      "dependencies": [
+        "fw",
+        "lwip"
+      ]
+    }
+  ]
+}

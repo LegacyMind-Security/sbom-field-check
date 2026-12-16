@@ -1,0 +1,246 @@
+{
+ "ok": true,
+ "report": {
+  "format": "spdx3",
+  "encoding": "json",
+  "version": "3.0.1",
+  "versionOk": true,
+  "legacyOk": false,
+  "ownMapping": false,
+  "sbomFields": [
+   {
+    "id": "sbomCreator",
+    "kind": "required",
+    "ok": false,
+    "elsewhere": true
+   },
+   {
+    "id": "timestamp",
+    "kind": "required",
+    "ok": true,
+    "value": "2022-11-03T07:10:10Z"
+   },
+   {
+    "id": "sbomUri",
+    "kind": "additional",
+    "ok": true,
+    "value": "https://spdx.org/spdxdocs/k8s-releng-bom-7c6a33ab-bd76-4b06-b291-a850e0815b07-specv3/document0"
+   }
+  ],
+  "componentCount": 3,
+  "roles": {
+   "full": 3,
+   "logical": 0,
+   "referenced": 0
+  },
+  "sourceArtifacts": 1,
+  "componentFields": [
+   {
+    "id": "creator",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "name",
+    "kind": "required",
+    "present": 3,
+    "total": 3,
+    "missing": []
+   },
+   {
+    "id": "version",
+    "kind": "required",
+    "present": 3,
+    "total": 3,
+    "missing": []
+   },
+   {
+    "id": "filename",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "dependencies",
+    "kind": "required",
+    "present": 3,
+    "total": 3,
+    "missing": []
+   },
+   {
+    "id": "completeness",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "licenceConcluded",
+    "kind": "required",
+    "present": 3,
+    "total": 3,
+    "missing": []
+   },
+   {
+    "id": "hash",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "executable",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ],
+    "derived": true
+   },
+   {
+    "id": "archive",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ],
+    "derived": true
+   },
+   {
+    "id": "structured",
+    "kind": "required",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "sourceUri",
+    "kind": "additional",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "deployableUri",
+    "kind": "additional",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ],
+    "elsewhere": 2
+   },
+   {
+    "id": "identifiers",
+    "kind": "additional",
+    "present": 3,
+    "total": 3,
+    "missing": []
+   },
+   {
+    "id": "licenceDeclared",
+    "kind": "additional",
+    "present": 0,
+    "total": 3,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   }
+  ],
+  "components": [
+   {
+    "label": "hyper 0.14",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "completeness",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "tokio 1.19.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "completeness",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pretty_env_logger 0.4.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "completeness",
+     "hash",
+     "executable",
+     "archive",
+     "structured",
+     "sourceUri",
+     "deployableUri",
+     "licenceDeclared"
+    ]
+   }
+  ],
+  "licenceIds": {
+   "listVersion": "3.29.0",
+   "total": 3,
+   "valid": 3,
+   "elsewhere": 0,
+   "deprecated": 0,
+   "invalid": []
+  }
+ }
+}

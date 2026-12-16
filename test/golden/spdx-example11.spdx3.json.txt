@@ -1,0 +1,40 @@
+spdx-example11.spdx3.json
+Format      SPDX 3.0.1 JSON: fits (TR 4)
+Components  3
+
+About the SBOM
+  Creator of the SBOM                 5.2.1  missing  (createdBy names no one with an e-mail or URL)
+  Timestamp                           5.2.1  present  2022-11-03T07:10:10Z
+  SBOM-URI                            5.2.3  present  https://spdx.org/spdxdocs/k8s-releng-bom-7c6a33ab-bd76-4b06-b291-a850e0815b07-specv3/document0
+
+Per component, required fields (TR 5.2.2)
+  Component creator                   5.2.2  0/3      missing on all
+  Component name                      5.2.2  3/3      complete
+  Component version                   5.2.2  3/3      complete
+  Filename                            5.2.2  0/3      missing on all
+  Dependencies                        5.2.2  3/3      complete
+  Completeness of dependencies        5.2.2  0/3      missing on all
+  Distribution licence (concluded)    5.2.2  3/3      complete
+  SHA-512 of the deployable           5.2.2  0/3      missing on all
+  Executable property                 5.2.2  0/3      missing on all
+  Archive property                    5.2.2  0/3      missing on all
+  Structured property                 5.2.2  0/3      missing on all
+
+Per component, additional fields, required where they exist (TR 5.2.3, 5.2.4)
+  Source code URI                     5.2.4  0/3      missing on all
+  URI of the deployable form          5.2.4  0/3      missing on all; 2 carry it in software_downloadLocation; the TR expects a binaryArtifact reference on the distribution file
+  Identifier (CPE, purl, SWID)        5.2.4  3/3      complete
+  Original licence (declared)         5.2.4  0/3      missing on all
+
+Licence identifiers (TR 6.1, SPDX licence list 3.29.0)
+  3/3 components with a licence name it by SPDX identifier or LicenseRef
+
+3 of 3 components have gaps, those with the most first:
+  hyper 0.14: Component creator, Filename, Completeness of dependencies, SHA-512 of the deployable, Executable property, Archive property, Structured property
+  tokio 1.19.2: Component creator, Filename, Completeness of dependencies, SHA-512 of the deployable, Executable property, Archive property, Structured property
+  pretty_env_logger 0.4.0: Component creator, Filename, Completeness of dependencies, SHA-512 of the deployable, Executable property, Archive property, Structured property
+
+Checked: format (TR 4), data fields (TR 5.2) and the form of licence identifiers (TR 6.1) of BSI TR-03183-2 v2.1.0.
+Not checked: whether an identifier fits the licence (TR 6.1, Annex C), LicenseRef definitions, schema
+validity, dependency depth (TR 5.1). Field coverage, no statement of conformity.
+The same check runs in the browser: https://www.legacymind.de/en/sbom-checker

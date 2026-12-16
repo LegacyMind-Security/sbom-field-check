@@ -1,0 +1,35 @@
+tr-complete-smoke.spdx3.json
+Format      SPDX 3.0.1 JSON: fits (TR 4)
+Components  1
+
+About the SBOM
+  Creator of the SBOM                 5.2.1  present
+  Timestamp                           5.2.1  present  2026-11-07T12:00:00Z
+  SBOM-URI                            5.2.3  present  urn:ex:sbom
+
+Per component, required fields (TR 5.2.2)
+  Component creator                   5.2.2  1/1      complete
+  Component name                      5.2.2  1/1      complete
+  Component version                   5.2.2  1/1      complete
+  Filename                            5.2.2  1/1      complete
+  Dependencies                        5.2.2  1/1      complete
+  Completeness of dependencies        5.2.2  1/1      complete
+  Distribution licence (concluded)    5.2.2  1/1      complete
+  SHA-512 of the deployable           5.2.2  1/1      complete
+  Executable property                 5.2.2  1/1      complete, derived from the distribution file
+  Archive property                    5.2.2  1/1      complete, derived from the distribution file
+  Structured property                 5.2.2  1/1      complete
+
+Per component, additional fields, required where they exist (TR 5.2.3, 5.2.4)
+  Source code URI                     5.2.4  1/1      complete
+  URI of the deployable form          5.2.4  1/1      complete
+  Identifier (CPE, purl, SWID)        5.2.4  1/1      complete
+  Original licence (declared)         5.2.4  1/1      complete
+
+Licence identifiers (TR 6.1, SPDX licence list 3.29.0)
+  1/1 components with a licence name it by SPDX identifier or LicenseRef
+
+Checked: format (TR 4), data fields (TR 5.2) and the form of licence identifiers (TR 6.1) of BSI TR-03183-2 v2.1.0.
+Not checked: whether an identifier fits the licence (TR 6.1, Annex C), LicenseRef definitions, schema
+validity, dependency depth (TR 5.1). Field coverage, no statement of conformity.
+The same check runs in the browser: https://www.legacymind.de/en/sbom-checker

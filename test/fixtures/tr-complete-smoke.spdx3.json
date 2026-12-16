@@ -1,0 +1,157 @@
+{
+  "@context": "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph": [
+    {
+      "type": "CreationInfo",
+      "@id": "_:ci",
+      "specVersion": "3.0.1",
+      "created": "2026-11-07T12:00:00Z",
+      "createdBy": [
+        "urn:ex:org"
+      ]
+    },
+    {
+      "type": "Organization",
+      "spdxId": "urn:ex:org",
+      "creationInfo": "_:ci",
+      "name": "Example Device GmbH",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "email",
+          "identifier": "psirt@device.example"
+        }
+      ]
+    },
+    {
+      "type": "SpdxDocument",
+      "spdxId": "urn:ex:doc",
+      "creationInfo": "_:ci",
+      "rootElement": [
+        "urn:ex:sbom"
+      ]
+    },
+    {
+      "type": "software_Sbom",
+      "spdxId": "urn:ex:sbom",
+      "creationInfo": "_:ci",
+      "rootElement": [
+        "urn:ex:fw"
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:ex:fw",
+      "creationInfo": "_:ci",
+      "name": "sensor-fw",
+      "software_packageVersion": "2.4.1",
+      "originatedBy": [
+        "urn:ex:org"
+      ],
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "packageUrl",
+          "identifier": "pkg:generic/example/sensor-fw@2.4.1"
+        }
+      ]
+    },
+    {
+      "type": "software_File",
+      "spdxId": "urn:ex:fwfile",
+      "creationInfo": "_:ci",
+      "name": "sensor-fw-2.4.1.bin",
+      "software_additionalPurpose": [
+        "executable",
+        "firmware"
+      ],
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha512",
+          "hashValue": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+        }
+      ],
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "binaryArtifact",
+          "locator": [
+            "https://device.example/fw/sensor-fw-2.4.1.bin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "software_SoftwareArtifact",
+      "spdxId": "urn:ex:src",
+      "creationInfo": "_:ci",
+      "software_primaryPurpose": "source",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "sourceArtifact",
+          "locator": [
+            "https://device.example/src/sensor-fw-2.4.1.tar.gz"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "urn:ex:lic",
+      "creationInfo": "_:ci",
+      "simplelicensing_licenseExpression": "LicenseRef-Example-Proprietary"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:ex:r1",
+      "creationInfo": "_:ci",
+      "from": "urn:ex:fw",
+      "relationshipType": "hasDistributionArtifact",
+      "to": [
+        "urn:ex:fwfile"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:ex:r2",
+      "creationInfo": "_:ci",
+      "from": "urn:ex:fw",
+      "relationshipType": "dependsOn",
+      "to": [],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:ex:r3",
+      "creationInfo": "_:ci",
+      "from": "urn:ex:fw",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "urn:ex:lic"
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:ex:r4",
+      "creationInfo": "_:ci",
+      "from": "urn:ex:fw",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "urn:ex:lic"
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:ex:r5",
+      "creationInfo": "_:ci",
+      "from": "urn:ex:src",
+      "relationshipType": "generates",
+      "to": [
+        "urn:ex:fw"
+      ]
+    }
+  ]
+}

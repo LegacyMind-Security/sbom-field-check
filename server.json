@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.LegacyMind-Security/sbom-field-check",
+  "title": "SBOM field check (BSI TR-03183-2)",
+  "description": "BSI TR-03183-2 field coverage of CycloneDX and SPDX SBOMs, per component, offline.",
+  "version": "0.1.0",
+  "websiteUrl": "https://www.legacymind.de/en/sbom-checker",
+  "repository": {
+    "url": "https://github.com/LegacyMind-Security/sbom-field-check",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@legacymind/sbom-field-check",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "packageArguments": [{ "type": "positional", "value": "mcp" }]
+    }
+  ]
+}

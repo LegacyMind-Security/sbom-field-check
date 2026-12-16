@@ -1,0 +1,4717 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "PX4 Firmware SBOM for px4_fmu-v6x_default",
+  "documentNamespace": "https://spdx.org/spdxdocs/px4_fmu-v6x_default-fbb21a6b-d239-5f76-8bae-bea218697a8a",
+  "creationInfo": {
+    "created": "2026-11-24T01:22:19Z",
+    "creators": [
+      "Tool: px4-generate-sbom",
+      "Organization: Dronecode Foundation"
+    ],
+    "licenseListVersion": "3.22"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "name": "px4_fmu-v6x_default",
+      "versionInfo": "v1.18.0-dirty",
+      "packageFileName": "px4_fmu-v6x_default.px4",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "FIRMWARE",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "Copyright (c) PX4 Development Team",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/PX4-Autopilot@v1.18.0-dirty"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-modules-mavlink-mavlink",
+      "name": "mavlink",
+      "versionInfo": "f9cb1f9e482977446c3dd953a16368d4834c6aa5",
+      "supplier": "Organization: mavlink",
+      "downloadLocation": "https://github.com/mavlink/mavlink.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LGPL-3.0-only AND MIT",
+      "licenseDeclared": "LGPL-3.0-only AND MIT",
+      "copyrightText": "NOASSERTION",
+      "licenseComments": "Generator is LGPL-3.0; PX4 ships only MIT-licensed generated headers.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/mavlink/mavlink@f9cb1f9e482977446c3dd953a16368d4834c6aa5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-drivers-gps-devices",
+      "name": "PX4-GPSDrivers",
+      "versionInfo": "3d2f8d87fa152182adc1e1c0dd07dc633678e269",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/PX4-GPSDrivers.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/PX4-GPSDrivers@3d2f8d87fa152182adc1e1c0dd07dc633678e269"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-platforms-nuttx-NuttX-nuttx",
+      "name": "NuttX",
+      "versionInfo": "3cc0c49601597d4a0c4df43b134b0dbc633dd04c",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/NuttX.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "licenseComments": "Composite LICENSE (6652 lines) includes BSD/MIT/ISC sub-components. Primary license is Apache-2.0. NOTICE file contains FAT LFN patent warnings.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/NuttX@3cc0c49601597d4a0c4df43b134b0dbc633dd04c"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-platforms-nuttx-NuttX-apps",
+      "name": "NuttX-apps",
+      "versionInfo": "e37940d8535f603a16b8f6f21c21edaf584218aa",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/NuttX-apps.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/NuttX-apps@e37940d8535f603a16b8f6f21c21edaf584218aa"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-lib-events-libevents",
+      "name": "libevents",
+      "versionInfo": "9ef591c447fe0386d698bf6fb9a6d27e43988ee4",
+      "supplier": "Organization: mavlink",
+      "downloadLocation": "https://github.com/mavlink/libevents.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/mavlink/libevents@9ef591c447fe0386d698bf6fb9a6d27e43988ee4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-modules-uxrce-dds-client-Micro-XRCE-DDS-Client",
+      "name": "Micro-XRCE-DDS-Client",
+      "versionInfo": "711aef423edd1820347b866d1e4164832df35d04",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/Micro-XRCE-DDS-Client.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/Micro-XRCE-DDS-Client@711aef423edd1820347b866d1e4164832df35d04"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-lib-heatshrink-heatshrink",
+      "name": "heatshrink",
+      "versionInfo": "052e6de72f67f1777198bce98f3de62f7f3c16a0",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/heatshrink.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/heatshrink@052e6de72f67f1777198bce98f3de62f7f3c16a0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-modules-uxrce-dds-client-Micro-XRCE-DDS-Client-v3",
+      "name": "Micro-XRCE-DDS-Client",
+      "versionInfo": "c88fb537e89a1095c49a6a535a55378d4c14cf2c",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/Micro-XRCE-DDS-Client.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/Micro-XRCE-DDS-Client@c88fb537e89a1095c49a6a535a55378d4c14cf2c"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-drivers-uavcan-libdronecan-dsdl",
+      "name": "DSDL",
+      "versionInfo": "993be80a62ec957c01fb41115b83663959a49f46",
+      "supplier": "Organization: PX4",
+      "downloadLocation": "https://github.com/PX4/DSDL.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/PX4/DSDL@993be80a62ec957c01fb41115b83663959a49f46"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Submodule-src-drivers-uavcan-libdronecan-libuavcan-dsdl-compiler-pydronecan",
+      "name": "pydronecan",
+      "versionInfo": "19fdf2e5b383243ccdb1094edae0603cf11469e8",
+      "supplier": "Organization: dronecan",
+      "downloadLocation": "https://github.com/dronecan/pydronecan",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/dronecan/pydronecan@19fdf2e5b383243ccdb1094edae0603cf11469e8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-argcomplete",
+      "name": "argcomplete",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/argcomplete/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/argcomplete"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-cerberus",
+      "name": "cerberus",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/cerberus/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/cerberus"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-coverage",
+      "name": "coverage",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/coverage/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/coverage"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-empy",
+      "name": "empy",
+      "versionInfo": ">=3.3,<4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/empy/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/empy"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-future",
+      "name": "future",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/future/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/future"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-jinja2",
+      "name": "jinja2",
+      "versionInfo": ">=2.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/jinja2/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jinja2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-jsonschema",
+      "name": "jsonschema",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/jsonschema/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jsonschema"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-kconfiglib",
+      "name": "kconfiglib",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/kconfiglib/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/kconfiglib"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-lark",
+      "name": "lark",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/lark/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/lark"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-lxml",
+      "name": "lxml",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/lxml/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/lxml"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-matplotlib",
+      "name": "matplotlib",
+      "versionInfo": ">=3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/matplotlib/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/matplotlib"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-numpy",
+      "name": "numpy",
+      "versionInfo": ">=1.13",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/numpy/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/numpy"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-nunavut",
+      "name": "nunavut",
+      "versionInfo": ">=1.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/nunavut/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/nunavut"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-packaging",
+      "name": "packaging",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/packaging/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/packaging"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pandas",
+      "name": "pandas",
+      "versionInfo": ">=0.21",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pandas/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pandas"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pkgconfig",
+      "name": "pkgconfig",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pkgconfig/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pkgconfig"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-psutil",
+      "name": "psutil",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/psutil/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/psutil"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pycryptodome",
+      "name": "pycryptodome",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pycryptodome/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pycryptodome"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pygments",
+      "name": "pygments",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pygments/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pygments"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pymavlink",
+      "name": "pymavlink",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pymavlink/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pymavlink"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pynacl",
+      "name": "pynacl",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pynacl/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pynacl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pyros-genmsg",
+      "name": "pyros-genmsg",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pyros-genmsg/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyros-genmsg"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pyserial",
+      "name": "pyserial",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pyserial/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyserial"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pyulog",
+      "name": "pyulog",
+      "versionInfo": ">=0.5.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pyulog/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyulog"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-pyyaml",
+      "name": "pyyaml",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/pyyaml/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyyaml"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-requests",
+      "name": "requests",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/requests/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/requests"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-setuptools",
+      "name": "setuptools",
+      "versionInfo": ">=39.2.0,<=81.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/setuptools/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/setuptools"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-six",
+      "name": "six",
+      "versionInfo": ">=1.12.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/six/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/six"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-sympy",
+      "name": "sympy",
+      "versionInfo": ">=1.10.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/sympy/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/sympy"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-toml",
+      "name": "toml",
+      "versionInfo": ">=0.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/toml/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/toml"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-PyDep-wheel",
+      "name": "wheel",
+      "versionInfo": ">=0.31.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://pypi.org/project/wheel/",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/wheel"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-adsb",
+      "name": "lib/adsb",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-airspeed",
+      "name": "lib/airspeed",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-atmosphere",
+      "name": "lib/atmosphere",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-battery",
+      "name": "lib/battery",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-button",
+      "name": "lib/button",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-cdev",
+      "name": "lib/cdev",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-circuit-breaker",
+      "name": "lib/circuit_breaker",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-clock-offset-estimator",
+      "name": "lib/clock_offset_estimator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-collision-prevention",
+      "name": "lib/collision_prevention",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-control-allocation-control-allocation",
+      "name": "lib/control_allocation/control_allocation",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-control-allocation-actuator-effectiveness",
+      "name": "lib/control_allocation/actuator_effectiveness",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-controllib",
+      "name": "lib/controllib",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-conversion",
+      "name": "lib/conversion",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-dataman-client",
+      "name": "lib/dataman_client",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-accelerometer",
+      "name": "lib/drivers/accelerometer",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-barometer",
+      "name": "lib/drivers/barometer",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-device",
+      "name": "lib/drivers/device",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-gyroscope",
+      "name": "lib/drivers/gyroscope",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-led",
+      "name": "lib/drivers/led",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-magnetometer",
+      "name": "lib/drivers/magnetometer",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-rangefinder",
+      "name": "lib/drivers/rangefinder",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-smbus",
+      "name": "lib/drivers/smbus",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-smbus-sbs",
+      "name": "lib/drivers/smbus_sbs",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-drivers-mcp-common",
+      "name": "lib/drivers/mcp_common",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-failure-injection",
+      "name": "lib/failure_injection",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-gnss",
+      "name": "lib/gnss",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-heatshrink",
+      "name": "lib/heatshrink",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-hysteresis",
+      "name": "lib/hysteresis",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-led",
+      "name": "lib/led",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-mathlib",
+      "name": "lib/mathlib",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-mixer-module",
+      "name": "lib/mixer_module",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-motion-planning",
+      "name": "lib/motion_planning",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-npfg",
+      "name": "lib/npfg",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-fw-performance-model",
+      "name": "lib/fw_performance_model",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-pid",
+      "name": "lib/pid",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-pure-pursuit",
+      "name": "lib/pure_pursuit",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-rate-control",
+      "name": "lib/rate_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-ringbuffer",
+      "name": "lib/ringbuffer",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-rover-control",
+      "name": "lib/rover_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-rtl",
+      "name": "lib/rtl",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-sensor-calibration",
+      "name": "lib/sensor_calibration",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-slew-rate",
+      "name": "lib/slew_rate",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-sticks",
+      "name": "lib/sticks",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-stick-yaw",
+      "name": "lib/stick_yaw",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-systemlib",
+      "name": "lib/systemlib",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-system-identification",
+      "name": "lib/system_identification",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-tecs",
+      "name": "lib/tecs",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-terrain-estimation",
+      "name": "lib/terrain_estimation",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-timesync",
+      "name": "lib/timesync",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-tunes",
+      "name": "lib/tunes",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-variable-length-ringbuffer",
+      "name": "lib/variable_length_ringbuffer",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-weather-vane",
+      "name": "lib/weather_vane",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-common-gpio-mcp",
+      "name": "platforms/nuttx/src/px4/common/gpio/mcp",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-common-srgbled",
+      "name": "platforms/nuttx/src/px4/common/srgbled",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32h7-adc",
+      "name": "platforms/nuttx/src/px4/stm/stm32h7/adc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-board-critmon",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/board_critmon",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-board-hw-info",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/board_hw_info",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-board-reset",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/board_reset",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-dshot",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/dshot",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-hrt",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/hrt",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-led-pwm",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/led_pwm",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-srgbled-dma",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/srgbled_dma",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-io-pins",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/io_pins",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-spi",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/spi",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-tone-alarm",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/tone_alarm",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-version",
+      "name": "platforms/nuttx/src/px4/stm/stm32_common/version",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32h7-px4io-serial",
+      "name": "platforms/nuttx/src/px4/stm/stm32h7/px4io_serial",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-common-uORB",
+      "name": "platforms/common/uORB",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-platforms-common-px4-work-queue",
+      "name": "platforms/common/px4_work_queue",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-adc-ads1115",
+      "name": "drivers/adc/ads1115",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-adc-board-adc",
+      "name": "drivers/adc/board_adc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-barometer-bmp388",
+      "name": "drivers/barometer/bmp388",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-barometer-bmp581",
+      "name": "drivers/barometer/bmp581",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-barometer-invensense-icp201xx",
+      "name": "drivers/barometer/invensense/icp201xx",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-camera-capture",
+      "name": "drivers/camera_capture",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-camera-trigger",
+      "name": "drivers/camera_trigger",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-cdcacm-autostart",
+      "name": "drivers/cdcacm_autostart",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-differential-pressure-ms4525do",
+      "name": "drivers/differential_pressure/ms4525do",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-differential-pressure-ms5525dso",
+      "name": "drivers/differential_pressure/ms5525dso",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-differential-pressure-sdp3x",
+      "name": "drivers/differential_pressure/sdp3x",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-lightware-laser-i2c",
+      "name": "drivers/distance_sensor/lightware_laser_i2c",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-lightware-laser-serial",
+      "name": "drivers/distance_sensor/lightware_laser_serial",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-ll40ls",
+      "name": "drivers/distance_sensor/ll40ls",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-tf02pro",
+      "name": "drivers/distance_sensor/tf02pro",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-tfmini",
+      "name": "drivers/distance_sensor/tfmini",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-ulanding-radar",
+      "name": "drivers/distance_sensor/ulanding_radar",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-vl53l0x",
+      "name": "drivers/distance_sensor/vl53l0x",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-distance-sensor-vl53l1x",
+      "name": "drivers/distance_sensor/vl53l1x",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-dshot",
+      "name": "drivers/dshot",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-gnss-septentrio",
+      "name": "drivers/gnss/septentrio",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-gps",
+      "name": "drivers/gps",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-heater",
+      "name": "drivers/heater",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-analog-devices-adis16470",
+      "name": "drivers/imu/analog_devices/adis16470",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-bosch-bmi088",
+      "name": "drivers/imu/bosch/bmi088",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-invensense-icm20649",
+      "name": "drivers/imu/invensense/icm20649",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-invensense-icm42670p",
+      "name": "drivers/imu/invensense/icm42670p",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-invensense-icm42688p",
+      "name": "drivers/imu/invensense/icm42688p",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-invensense-icm45686",
+      "name": "drivers/imu/invensense/icm45686",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-invensense-iim42652",
+      "name": "drivers/imu/invensense/iim42652",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-invensense-iim42653",
+      "name": "drivers/imu/invensense/iim42653",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-imu-st-lsm6dsv",
+      "name": "drivers/imu/st/lsm6dsv",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-lights-rgbled",
+      "name": "drivers/lights/rgbled",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-lights-rgbled-aw2023",
+      "name": "drivers/lights/rgbled_aw2023",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-lights-rgbled-is31fl3195",
+      "name": "drivers/lights/rgbled_is31fl3195",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-lights-rgbled-lp5562",
+      "name": "drivers/lights/rgbled_lp5562",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-lights-rgbled-ncp5623c",
+      "name": "drivers/lights/rgbled_ncp5623c",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-akm-ak09916",
+      "name": "drivers/magnetometer/akm/ak09916",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-akm-ak8963",
+      "name": "drivers/magnetometer/akm/ak8963",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-bosch-bmm150",
+      "name": "drivers/magnetometer/bosch/bmm150",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-bosch-bmm350",
+      "name": "drivers/magnetometer/bosch/bmm350",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-hmc5883",
+      "name": "drivers/magnetometer/hmc5883",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-isentek-ist8308",
+      "name": "drivers/magnetometer/isentek/ist8308",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-isentek-ist8310",
+      "name": "drivers/magnetometer/isentek/ist8310",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-lis3mdl",
+      "name": "drivers/magnetometer/lis3mdl",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-lsm303agr",
+      "name": "drivers/magnetometer/lsm303agr",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-memsic-mmc5983ma",
+      "name": "drivers/magnetometer/memsic/mmc5983ma",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-qmc5883l",
+      "name": "drivers/magnetometer/qmc5883l",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-qmc5883p",
+      "name": "drivers/magnetometer/qmc5883p",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-rm3100",
+      "name": "drivers/magnetometer/rm3100",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-st-iis2mdc",
+      "name": "drivers/magnetometer/st/iis2mdc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-magnetometer-voltafield-af9838",
+      "name": "drivers/magnetometer/voltafield/af9838",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-osd-msp-osd-MessageDisplay",
+      "name": "drivers/osd/msp_osd/MessageDisplay",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-osd-msp-osd",
+      "name": "drivers/osd/msp_osd",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-power-monitor-ina226",
+      "name": "drivers/power_monitor/ina226",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-power-monitor-ina228",
+      "name": "drivers/power_monitor/ina228",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-power-monitor-ina238",
+      "name": "drivers/power_monitor/ina238",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-pwm-input",
+      "name": "drivers/pwm_input",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-pwm-out",
+      "name": "drivers/pwm_out",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-px4io",
+      "name": "drivers/px4io",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-rc-crsf-rc",
+      "name": "drivers/rc/crsf_rc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-rc-dsm-rc",
+      "name": "drivers/rc/dsm_rc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-rc-ghst-rc",
+      "name": "drivers/rc/ghst_rc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-rc-sbus-rc",
+      "name": "drivers/rc/sbus_rc",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-safety-button",
+      "name": "drivers/safety_button",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-tone-alarm",
+      "name": "drivers/tone_alarm",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-drivers-uavcan",
+      "name": "drivers/uavcan",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-airspeed-selector",
+      "name": "modules/airspeed_selector",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-battery-status",
+      "name": "modules/battery_status",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-camera-feedback",
+      "name": "modules/camera_feedback",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-commander-Arming-ArmAuthorization",
+      "name": "modules/commander/Arming/ArmAuthorization",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-commander-failsafe",
+      "name": "modules/commander/failsafe",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-commander-failure-detector",
+      "name": "modules/commander/failure_detector",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-commander-HealthAndArmingChecks",
+      "name": "modules/commander/HealthAndArmingChecks",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-commander-MulticopterThrowLaunch",
+      "name": "modules/commander/MulticopterThrowLaunch",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-commander",
+      "name": "modules/commander",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-control-allocator-VehicleActuatorEffectiveness",
+      "name": "modules/control_allocator/VehicleActuatorEffectiveness",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-control-allocator",
+      "name": "modules/control_allocator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-dataman",
+      "name": "modules/dataman",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-ekf2",
+      "name": "modules/ekf2",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-esc-battery",
+      "name": "modules/esc_battery",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-events",
+      "name": "modules/events",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-FlightTask",
+      "name": "modules/flight_mode_manager/tasks/FlightTask",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Utility",
+      "name": "modules/flight_mode_manager/tasks/Utility",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Auto",
+      "name": "modules/flight_mode_manager/tasks/Auto",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Descend",
+      "name": "modules/flight_mode_manager/tasks/Descend",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Failsafe",
+      "name": "modules/flight_mode_manager/tasks/Failsafe",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAcceleration",
+      "name": "modules/flight_mode_manager/tasks/ManualAcceleration",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAccelerationSlow",
+      "name": "modules/flight_mode_manager/tasks/ManualAccelerationSlow",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAltitude",
+      "name": "modules/flight_mode_manager/tasks/ManualAltitude",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAltitudeSmoothVel",
+      "name": "modules/flight_mode_manager/tasks/ManualAltitudeSmoothVel",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualPosition",
+      "name": "modules/flight_mode_manager/tasks/ManualPosition",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Transition",
+      "name": "modules/flight_mode_manager/tasks/Transition",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-AltitudeCruise",
+      "name": "modules/flight_mode_manager/tasks/AltitudeCruise",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-AutoFollowTarget-follow-target-estimator",
+      "name": "modules/flight_mode_manager/tasks/AutoFollowTarget/follow_target_estimator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-AutoFollowTarget",
+      "name": "modules/flight_mode_manager/tasks/AutoFollowTarget",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Orbit",
+      "name": "modules/flight_mode_manager/tasks/Orbit",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-flight-mode-manager",
+      "name": "modules/flight_mode_manager",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-att-control",
+      "name": "modules/fw_att_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-autotune-attitude-control",
+      "name": "modules/fw_autotune_attitude_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-lateral-longitudinal-control",
+      "name": "modules/fw_lateral_longitudinal_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-mode-manager-launchdetection",
+      "name": "modules/fw_mode_manager/launchdetection",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-mode-manager-runway-takeoff",
+      "name": "modules/fw_mode_manager/runway_takeoff",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-mode-manager",
+      "name": "modules/fw_mode_manager",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-fw-rate-control",
+      "name": "modules/fw_rate_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-gimbal",
+      "name": "modules/gimbal",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-gyro-calibration",
+      "name": "modules/gyro_calibration",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-hardfault-stream",
+      "name": "modules/hardfault_stream",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-land-detector",
+      "name": "modules/land_detector",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-landing-target-estimator",
+      "name": "modules/landing_target_estimator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-load-mon",
+      "name": "modules/load_mon",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-logger",
+      "name": "modules/logger",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mag-bias-estimator",
+      "name": "modules/mag_bias_estimator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-manual-control",
+      "name": "modules/manual_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mavlink",
+      "name": "modules/mavlink",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-att-control-AttitudeControl",
+      "name": "modules/mc_att_control/AttitudeControl",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-att-control",
+      "name": "modules/mc_att_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-autotune-attitude-control",
+      "name": "modules/mc_autotune_attitude_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-hover-thrust-estimator",
+      "name": "modules/mc_hover_thrust_estimator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-pos-control-GotoControl",
+      "name": "modules/mc_pos_control/GotoControl",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-pos-control-PositionControl",
+      "name": "modules/mc_pos_control/PositionControl",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-pos-control-Takeoff",
+      "name": "modules/mc_pos_control/Takeoff",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-pos-control",
+      "name": "modules/mc_pos_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-mc-rate-control",
+      "name": "modules/mc_rate_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-navigator-MissionFeasibility",
+      "name": "modules/navigator/MissionFeasibility",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-navigator",
+      "name": "modules/navigator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-rc-update",
+      "name": "modules/rc_update",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-data-validator",
+      "name": "modules/sensors/data_validator",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-acceleration",
+      "name": "modules/sensors/vehicle_acceleration",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-imu",
+      "name": "modules/sensors/vehicle_imu",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-air-data",
+      "name": "modules/sensors/vehicle_air_data",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-angular-velocity",
+      "name": "modules/sensors/vehicle_angular_velocity",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-gps-position",
+      "name": "modules/sensors/vehicle_gps_position",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-magnetometer",
+      "name": "modules/sensors/vehicle_magnetometer",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors-vehicle-optical-flow",
+      "name": "modules/sensors/vehicle_optical_flow",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-sensors",
+      "name": "modules/sensors",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-uxrce-dds-client",
+      "name": "modules/uxrce_dds_client",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-modules-vtol-att-control",
+      "name": "modules/vtol_att_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-actuator-test",
+      "name": "systemcmds/actuator_test",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-bsondump",
+      "name": "systemcmds/bsondump",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-dmesg",
+      "name": "systemcmds/dmesg",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-gpio",
+      "name": "systemcmds/gpio",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-hardfault-log",
+      "name": "systemcmds/hardfault_log",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-i2c-launcher",
+      "name": "systemcmds/i2c_launcher",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-i2cdetect",
+      "name": "systemcmds/i2cdetect",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-led-control",
+      "name": "systemcmds/led_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-mft",
+      "name": "systemcmds/mft",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-mtd",
+      "name": "systemcmds/mtd",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-netman",
+      "name": "systemcmds/netman",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-nshterm",
+      "name": "systemcmds/nshterm",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-param",
+      "name": "systemcmds/param",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-perf",
+      "name": "systemcmds/perf",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-reboot",
+      "name": "systemcmds/reboot",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-system-time",
+      "name": "systemcmds/system_time",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-top",
+      "name": "systemcmds/top",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-topic-listener",
+      "name": "systemcmds/topic_listener",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-tune-control",
+      "name": "systemcmds/tune_control",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-uorb",
+      "name": "systemcmds/uorb",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-ver",
+      "name": "systemcmds/ver",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-systemcmds-work-queue",
+      "name": "systemcmds/work_queue",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Module-src-lib-events",
+      "name": "lib/events",
+      "versionInfo": "v1.18.0-dirty",
+      "supplier": "Organization: Dronecode Foundation",
+      "downloadLocation": "https://github.com/PX4/PX4-Autopilot",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Compiler--usr-bin-arm-none-eabi-gcc",
+      "name": "/usr/bin/arm-none-eabi-gcc",
+      "versionInfo": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-modules-mavlink-mavlink"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-drivers-gps-devices"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-platforms-nuttx-NuttX-nuttx"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-platforms-nuttx-NuttX-apps"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-lib-events-libevents"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-modules-uxrce-dds-client-Micro-XRCE-DDS-Client"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-lib-heatshrink-heatshrink"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-modules-uxrce-dds-client-Micro-XRCE-DDS-Client-v3"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-drivers-uavcan-libdronecan-dsdl"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Submodule-src-drivers-uavcan-libdronecan-libuavcan-dsdl-compiler-pydronecan"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-argcomplete",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-cerberus",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-coverage",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-empy",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-future",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-jinja2",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-jsonschema",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-kconfiglib",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-lark",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-lxml",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-matplotlib",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-numpy",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-nunavut",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-packaging",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pandas",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pkgconfig",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-psutil",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pycryptodome",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pygments",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pymavlink",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pynacl",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pyros-genmsg",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pyserial",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pyulog",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-pyyaml",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-requests",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-setuptools",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-six",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-sympy",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-toml",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PyDep-wheel",
+      "relationshipType": "BUILD_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-adsb"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-airspeed"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-atmosphere"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-battery"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-button"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-cdev"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-circuit-breaker"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-clock-offset-estimator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-collision-prevention"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-control-allocation-control-allocation"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-control-allocation-actuator-effectiveness"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-controllib"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-conversion"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-dataman-client"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-accelerometer"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-barometer"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-device"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-gyroscope"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-led"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-magnetometer"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-rangefinder"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-smbus"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-smbus-sbs"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-drivers-mcp-common"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-failure-injection"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-gnss"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-heatshrink"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-hysteresis"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-led"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-mathlib"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-mixer-module"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-motion-planning"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-npfg"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-fw-performance-model"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-pid"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-pure-pursuit"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-rate-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-ringbuffer"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-rover-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-rtl"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-sensor-calibration"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-slew-rate"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-sticks"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-stick-yaw"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-systemlib"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-system-identification"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-tecs"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-terrain-estimation"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-timesync"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-tunes"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-variable-length-ringbuffer"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-weather-vane"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-common-gpio-mcp"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-common-srgbled"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32h7-adc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-board-critmon"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-board-hw-info"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-board-reset"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-dshot"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-hrt"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-led-pwm"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-srgbled-dma"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-io-pins"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-spi"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-tone-alarm"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32-common-version"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-nuttx-src-px4-stm-stm32h7-px4io-serial"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-common-uORB"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-platforms-common-px4-work-queue"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-adc-ads1115"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-adc-board-adc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-barometer-bmp388"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-barometer-bmp581"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-barometer-invensense-icp201xx"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-camera-capture"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-camera-trigger"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-cdcacm-autostart"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-differential-pressure-ms4525do"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-differential-pressure-ms5525dso"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-differential-pressure-sdp3x"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-lightware-laser-i2c"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-lightware-laser-serial"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-ll40ls"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-tf02pro"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-tfmini"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-ulanding-radar"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-vl53l0x"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-distance-sensor-vl53l1x"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-dshot"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-gnss-septentrio"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-gps"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-heater"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-analog-devices-adis16470"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-bosch-bmi088"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-invensense-icm20649"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-invensense-icm42670p"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-invensense-icm42688p"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-invensense-icm45686"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-invensense-iim42652"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-invensense-iim42653"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-imu-st-lsm6dsv"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-lights-rgbled"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-lights-rgbled-aw2023"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-lights-rgbled-is31fl3195"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-lights-rgbled-lp5562"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-lights-rgbled-ncp5623c"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-akm-ak09916"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-akm-ak8963"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-bosch-bmm150"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-bosch-bmm350"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-hmc5883"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-isentek-ist8308"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-isentek-ist8310"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-lis3mdl"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-lsm303agr"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-memsic-mmc5983ma"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-qmc5883l"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-qmc5883p"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-rm3100"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-st-iis2mdc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-magnetometer-voltafield-af9838"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-osd-msp-osd-MessageDisplay"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-osd-msp-osd"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-power-monitor-ina226"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-power-monitor-ina228"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-power-monitor-ina238"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-pwm-input"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-pwm-out"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-px4io"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-rc-crsf-rc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-rc-dsm-rc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-rc-ghst-rc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-rc-sbus-rc"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-safety-button"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-tone-alarm"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-drivers-uavcan"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-airspeed-selector"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-battery-status"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-camera-feedback"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-commander-Arming-ArmAuthorization"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-commander-failsafe"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-commander-failure-detector"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-commander-HealthAndArmingChecks"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-commander-MulticopterThrowLaunch"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-commander"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-control-allocator-VehicleActuatorEffectiveness"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-control-allocator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-dataman"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-ekf2"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-esc-battery"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-events"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-FlightTask"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Utility"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Auto"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Descend"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Failsafe"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAcceleration"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAccelerationSlow"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAltitude"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualAltitudeSmoothVel"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-ManualPosition"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Transition"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-AltitudeCruise"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-AutoFollowTarget-follow-target-estimator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-AutoFollowTarget"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager-tasks-Orbit"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-flight-mode-manager"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-att-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-autotune-attitude-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-lateral-longitudinal-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-mode-manager-launchdetection"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-mode-manager-runway-takeoff"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-mode-manager"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-fw-rate-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-gimbal"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-gyro-calibration"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-hardfault-stream"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-land-detector"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-landing-target-estimator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-load-mon"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-logger"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mag-bias-estimator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-manual-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mavlink"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-att-control-AttitudeControl"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-att-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-autotune-attitude-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-hover-thrust-estimator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-pos-control-GotoControl"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-pos-control-PositionControl"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-pos-control-Takeoff"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-pos-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-mc-rate-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-navigator-MissionFeasibility"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-navigator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-rc-update"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-data-validator"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-acceleration"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-imu"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-air-data"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-angular-velocity"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-gps-position"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-magnetometer"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors-vehicle-optical-flow"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-sensors"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-uxrce-dds-client"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-modules-vtol-att-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-actuator-test"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-bsondump"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-dmesg"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-gpio"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-hardfault-log"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-i2c-launcher"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-i2cdetect"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-led-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-mft"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-mtd"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-netman"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-nshterm"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-param"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-perf"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-reboot"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-system-time"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-top"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-topic-listener"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-tune-control"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-uorb"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-ver"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-systemcmds-work-queue"
+    },
+    {
+      "spdxElementId": "SPDXRef-PX4-px4-fmu-v6x-default",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Module-src-lib-events"
+    },
+    {
+      "spdxElementId": "SPDXRef-Compiler--usr-bin-arm-none-eabi-gcc",
+      "relationshipType": "BUILD_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-PX4-px4-fmu-v6x-default"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+ "ok": true,
+ "report": {
+  "format": "cyclonedx",
+  "encoding": "json",
+  "version": "1.6",
+  "versionOk": true,
+  "legacyOk": false,
+  "ownMapping": false,
+  "primary": "sensor-fw 2.4.1",
+  "sbomFields": [
+   {
+    "id": "sbomCreator",
+    "kind": "required",
+    "ok": true
+   },
+   {
+    "id": "timestamp",
+    "kind": "required",
+    "ok": true,
+    "value": "2026-11-07T12:00:00Z"
+   },
+   {
+    "id": "sbomUri",
+    "kind": "additional",
+    "ok": true,
+    "value": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79"
+   }
+  ],
+  "componentCount": 2,
+  "roles": {
+   "full": 2,
+   "logical": 0,
+   "referenced": 0
+  },
+  "sourceArtifacts": 0,
+  "componentFields": [
+   {
+    "id": "creator",
+    "kind": "required",
+    "present": 1,
+    "total": 2,
+    "missing": [
+     "sensor-fw 2.4.1"
+    ]
+   },
+   {
+    "id": "name",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "version",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "filename",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "dependencies",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "completeness",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "licenceConcluded",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "hash",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "executable",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "archive",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "structured",
+    "kind": "required",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "sourceUri",
+    "kind": "additional",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "deployableUri",
+    "kind": "additional",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "identifiers",
+    "kind": "additional",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   },
+   {
+    "id": "licenceDeclared",
+    "kind": "additional",
+    "present": 2,
+    "total": 2,
+    "missing": []
+   }
+  ],
+  "components": [
+   {
+    "label": "sensor-fw 2.4.1",
+    "role": "full",
+    "missing": [
+     "creator"
+    ]
+   },
+   {
+    "label": "lwip 2.2.1",
+    "role": "full",
+    "missing": []
+   }
+  ],
+  "licenceIds": {
+   "listVersion": "3.29.0",
+   "total": 2,
+   "valid": 1,
+   "elsewhere": 1,
+   "deprecated": 0,
+   "invalid": [
+    {
+     "label": "sensor-fw 2.4.1",
+     "values": [
+      {
+       "value": "Example Device proprietary licence",
+       "problem": "name"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

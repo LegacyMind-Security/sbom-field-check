@@ -1,0 +1,231 @@
+{
+ "ok": true,
+ "report": {
+  "format": "spdx2",
+  "encoding": "json",
+  "version": "2.3",
+  "versionOk": false,
+  "legacyOk": true,
+  "ownMapping": true,
+  "sbomFields": [
+   {
+    "id": "sbomCreator",
+    "kind": "required",
+    "ok": false,
+    "elsewhere": true
+   },
+   {
+    "id": "timestamp",
+    "kind": "required",
+    "ok": true,
+    "value": "2022-11-03T07:10:10Z"
+   },
+   {
+    "id": "sbomUri",
+    "kind": "additional",
+    "ok": true,
+    "value": "https://spdx.org/spdxdocs/k8s-releng-bom-7c6a33ab-bd76-4b06-b291-a850e0815b07"
+   }
+  ],
+  "componentCount": 4,
+  "roles": {
+   "full": 4,
+   "logical": 0,
+   "referenced": 0
+  },
+  "sourceArtifacts": 0,
+  "componentFields": [
+   {
+    "id": "creator",
+    "kind": "required",
+    "present": 0,
+    "total": 4,
+    "missing": [
+     "hello-server-src 0.1.0",
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "name",
+    "kind": "required",
+    "present": 4,
+    "total": 4,
+    "missing": []
+   },
+   {
+    "id": "version",
+    "kind": "required",
+    "present": 4,
+    "total": 4,
+    "missing": []
+   },
+   {
+    "id": "filename",
+    "kind": "required",
+    "present": 0,
+    "total": 4,
+    "missing": [
+     "hello-server-src 0.1.0",
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "dependencies",
+    "kind": "required",
+    "present": 4,
+    "total": 4,
+    "missing": []
+   },
+   {
+    "id": "completeness",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "licenceConcluded",
+    "kind": "required",
+    "present": 4,
+    "total": 4,
+    "missing": []
+   },
+   {
+    "id": "hash",
+    "kind": "required",
+    "present": 0,
+    "total": 4,
+    "missing": [
+     "hello-server-src 0.1.0",
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "executable",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "archive",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "structured",
+    "kind": "required",
+    "present": 0,
+    "total": 0,
+    "missing": [],
+    "notApplicable": true
+   },
+   {
+    "id": "sourceUri",
+    "kind": "additional",
+    "present": 0,
+    "total": 4,
+    "missing": [
+     "hello-server-src 0.1.0",
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "deployableUri",
+    "kind": "additional",
+    "present": 2,
+    "total": 4,
+    "missing": [
+     "hello-server-src 0.1.0",
+     "pretty_env_logger 0.4.0"
+    ]
+   },
+   {
+    "id": "identifiers",
+    "kind": "additional",
+    "present": 4,
+    "total": 4,
+    "missing": []
+   },
+   {
+    "id": "licenceDeclared",
+    "kind": "additional",
+    "present": 1,
+    "total": 4,
+    "missing": [
+     "hyper 0.14",
+     "tokio 1.19.2",
+     "pretty_env_logger 0.4.0"
+    ]
+   }
+  ],
+  "components": [
+   {
+    "label": "hello-server-src 0.1.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "deployableUri"
+    ]
+   },
+   {
+    "label": "hyper 0.14",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "tokio 1.19.2",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "licenceDeclared"
+    ]
+   },
+   {
+    "label": "pretty_env_logger 0.4.0",
+    "role": "full",
+    "missing": [
+     "creator",
+     "filename",
+     "hash",
+     "sourceUri",
+     "deployableUri",
+     "licenceDeclared"
+    ]
+   }
+  ],
+  "licenceIds": {
+   "listVersion": "3.29.0",
+   "total": 4,
+   "valid": 4,
+   "elsewhere": 0,
+   "deprecated": 0,
+   "invalid": []
+  }
+ }
+}
