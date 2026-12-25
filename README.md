@@ -8,6 +8,15 @@ The same check runs in the browser, nothing uploaded: https://www.legacymind.de/
 
 ## Run it
 
+Python:
+
+```
+pip install sbom-field-check
+sbom-field-check sbom.cdx.json
+```
+
+Node (the npm package follows; until it is published, use the Python package):
+
 ```
 npx @legacymind/sbom-field-check sbom.cdx.json
 npx @legacymind/sbom-field-check sbom.spdx.json --json
