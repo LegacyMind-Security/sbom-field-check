@@ -1,5 +1,7 @@
 # sbom-field-check
 
+[![PyPI](https://img.shields.io/pypi/v/sbom-field-check)](https://pypi.org/project/sbom-field-check/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25638604.svg)](https://doi.org/10.5281/zenodo.25638604)
+
 Which fields of BSI TR-03183-2 your SBOM fills, per component, where the data already sits in the wrong field, offline, as CLI, library and MCP tool.
 
 CycloneDX (JSON, XML) and SPDX (2.x, 3.0.1 JSON). Checked against TR-03183-2 version 2.1.0 and the SPDX licence list 3.29.0. Field coverage, no statement of conformity.
