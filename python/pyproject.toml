@@ -15,7 +15,6 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Operating System :: OS Independent",
   "Topic :: Security",
-  "Private :: Do Not Upload",
 ]
 dependencies = []
 

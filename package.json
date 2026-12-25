@@ -60,6 +60,5 @@
     "url": "https://github.com/LegacyMind-Security/sbom-field-check/issues"
   },
   "author": "LegacyMind GmbH (https://www.legacymind.de)",
-  "license": "Apache-2.0",
-  "private": true
+  "license": "Apache-2.0"
 }
